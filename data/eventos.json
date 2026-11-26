@@ -168,5 +168,523 @@
       }
     ],
     "notas": []
+  },
+  {
+    "id": "2026-11-22-grand-theft-auto-vi-opencritic",
+    "fecha": "2026-11-22",
+    "cadencia": "semanal",
+    "tramo": "A",
+    "juego": "Grand Theft Auto VI",
+    "resumen": "Salió el 19 de noviembre en PS5 y Xbox Series. OpenCritic 99 (93 críticos) y Metacritic 99; usuarios de Metacritic 5,6 sobre 10 con 70.035 valoraciones.",
+    "puntuacion": 72,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/15398/grand-theft-auto-vi"
+      },
+      {
+        "texto": "Metacritic",
+        "url": "https://www.metacritic.com/game/grand-theft-auto-vi/"
+      }
+    ],
+    "notas": [
+      "divergencia"
+    ]
+  },
+  {
+    "id": "2026-11-22-the-binding-of-isaac-repentance-online-metacritic",
+    "fecha": "2026-11-22",
+    "cadencia": "semanal",
+    "tramo": "A",
+    "juego": "The Binding of Isaac: Repentance+ Online",
+    "resumen": "Salió el 19 de noviembre en PS5, Xbox Series y Switch 2. Metacritic 90 con 10 reseñas en Switch 2; usuarios 8,5 con 75 valoraciones (puntuación provisional).",
+    "puntuacion": 76,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Metacritic",
+        "url": "https://www.metacritic.com/game/the-binding-of-isaac-repentance-plus-online/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-22-deltarune-cap-tulo-6-siliconera",
+    "fecha": "2026-11-22",
+    "cadencia": "semanal",
+    "tramo": "B",
+    "juego": "Deltarune Capítulo 6",
+    "resumen": "Según el boletín de Toby Fox, el borrador del capítulo ya puede jugarse de principio a fin. Sin fecha de lanzamiento.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Siliconera",
+        "url": "https://www.siliconera.com/deltarune-chapter-6-can-be-played-from-beginning-to-end/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-22-spyro-a-realm-beyond-gematsu",
+    "fecha": "2026-11-22",
+    "cadencia": "semanal",
+    "tramo": "B",
+    "juego": "Spyro: A Realm Beyond",
+    "resumen": "Activision publica un teaser de cara a The Game Awards 2026. Sin fecha.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/spyro-a-realm-beyond-teased-for-the-game-awards-2026"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-22-the-first-zombie-gematsu",
+    "fecha": "2026-11-22",
+    "cadencia": "semanal",
+    "tramo": "B",
+    "juego": "The First Zombie",
+    "resumen": "Sale el 16 de diciembre; juego «al revés» producido por Kentaro Fujii.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/the-first-zombie-launches-december-16"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-22-farland-saga-proyecto-30-aniversario-gematsu",
+    "fecha": "2026-11-22",
+    "cadencia": "semanal",
+    "tramo": "B",
+    "juego": "Farland Saga (proyecto 30 aniversario)",
+    "resumen": "Entergram adelanta un proyecto por el 30 aniversario de la saga. Solo un teaser, sin detalles.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/entergram-teases-farland-saga-30th-anniversary-project"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-22-danganronpa-2-2-gematsu",
+    "fecha": "2026-11-22",
+    "cadencia": "semanal",
+    "tramo": "B",
+    "juego": "Danganronpa 2×2",
+    "resumen": "Spike Chunsoft muestra nuevo vídeo, capturas y sistemas de juego.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/danganronpa-2x2-details-akimbo-consensus-system-refined-returning-systems"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-22-expelled-from-paradise-the-stellar-angel-gematsu",
+    "fecha": "2026-11-22",
+    "cadencia": "semanal",
+    "tramo": "B",
+    "juego": "Expelled from Paradise: The Stellar Angel",
+    "resumen": "Publicados los primeros 40 minutos de juego.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/expelled-from-paradise-the-stellar-angel-first-40-minutes-of-gameplay"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-22-exodus-gematsu",
+    "fecha": "2026-11-22",
+    "cadencia": "semanal",
+    "tramo": "B",
+    "juego": "EXODUS",
+    "resumen": "Archetype publica un featurette de 8 minutos, «Female Jun Reveal».",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/exodus-female-jun-reveal-scrappy-salvager-featurette"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-15-zelda-ocarina-of-time-remake-gematsu",
+    "fecha": "2026-11-15",
+    "cadencia": "semanal",
+    "tramo": "B",
+    "juego": "The Legend of Zelda: Ocarina of Time (remake)",
+    "resumen": "Vende 5,2 millones de unidades en cuatro días; Metacritic 96. Varios medios hablan de una campaña coordinada de reseñas negativas.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/the-legend-of-zelda-ocarina-of-time-remake-sales-top-5-2-million-in-four-days"
+      }
+    ],
+    "notas": [
+      "polemica"
+    ]
+  },
+  {
+    "id": "2026-11-15-stranger-than-heaven-gosugamers",
+    "fecha": "2026-11-15",
+    "cadencia": "semanal",
+    "tramo": "B",
+    "juego": "Stranger Than Heaven",
+    "resumen": "SEGA y RGG Studio publican el tráiler de historia del Acto 2, «Kure». Ventana de lanzamiento: invierno de 2026.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "GoSuGamers",
+        "url": "https://www.gosugamers.net/entertainment/news/78388-sega-reveals-new-details-for-stranger-than-heaven-in-special-look-livestream-launches-winter-2026"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-15-wolfenstein-3-opencritic",
+    "fecha": "2026-11-15",
+    "cadencia": "semanal",
+    "tramo": "B",
+    "juego": "Wolfenstein 3",
+    "resumen": "Gematsu y VGC informan de que está en producción en MachineGames; hasta julio era un rumor.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/news/34628/its-official-wolfenstein-returns-in-fall-2026"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-15-romancing-saga-3-destinies-united-gematsu",
+    "fecha": "2026-11-15",
+    "cadencia": "semanal",
+    "tramo": "B",
+    "juego": "Romancing SaGa 3: Destinies United",
+    "resumen": "Square Enix adelanta el lanzamiento al 4 de febrero de 2027.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-15-trails-beyond-the-horizon-secuela-gematsu",
+    "fecha": "2026-11-15",
+    "cadencia": "semanal",
+    "tramo": "B",
+    "juego": "Secuela de Trails beyond the Horizon",
+    "resumen": "Falcom anuncia la secuela; sale en Japón antes de septiembre de 2027.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-15-attack-on-titan-3-gematsu",
+    "fecha": "2026-11-15",
+    "cadencia": "semanal",
+    "tramo": "B",
+    "juego": "Attack on Titan 3",
+    "resumen": "Koei Tecmo y Omega Force muestran 11 minutos de juego.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-15-gta-vi-macca-friends-gematsu",
+    "fecha": "2026-11-15",
+    "cadencia": "semanal",
+    "tramo": "B",
+    "juego": "Grand Theft Auto VI",
+    "resumen": "Tráiler de la serie animada dentro del juego, «Macca & Friends».",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-15-super-meat-boy-again-gematsu",
+    "fecha": "2026-11-15",
+    "cadencia": "semanal",
+    "tramo": "B",
+    "juego": "Super Meat Boy Again+",
+    "resumen": "Team Meat lo anuncia para PC.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-15-guild-saga-vanished-worlds-gematsu",
+    "fecha": "2026-11-15",
+    "cadencia": "semanal",
+    "tramo": "B",
+    "juego": "Guild Saga: Vanished Worlds",
+    "resumen": "Llega a PS5 en mayo de 2027.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-08-zelda-ocarina-of-time-remake-metacritic",
+    "fecha": "2026-11-08",
+    "cadencia": "semanal",
+    "tramo": "A",
+    "juego": "The Legend of Zelda: Ocarina of Time (remake)",
+    "resumen": "Salió el 5 de noviembre en Switch 2. Metacritic 96 (90 críticas); usuarios 9,6 con 3.476 valoraciones (96 % positivas).",
+    "puntuacion": 95,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Metacritic",
+        "url": "https://www.metacritic.com/game/the-legend-of-zelda-ocarina-of-time-2026/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-08-phantom-blade-zero-metacritic",
+    "fecha": "2026-11-08",
+    "cadencia": "semanal",
+    "tramo": "A",
+    "juego": "Phantom Blade Zero",
+    "resumen": "Salió el 29 de octubre en PS5 y PC. Metacritic 88 en PC y 86 en PS5; usuarios de PC 8,7 con 1.492 valoraciones.",
+    "puntuacion": 75,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Metacritic",
+        "url": "https://www.metacritic.com/game/phantom-blade-zero/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-08-the-elder-scrolls-vi-sentinel-gematsu",
+    "fecha": "2026-11-08",
+    "cadencia": "semanal",
+    "tramo": "B",
+    "juego": "The Elder Scrolls VI: Sentinel",
+    "resumen": "Bethesda anuncia el subtítulo «Sentinel».",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/the-elder-scrolls-vi-sentinel-subtitle-announced"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-08-thief-the-dark-project-remastered-gematsu",
+    "fecha": "2026-11-08",
+    "cadencia": "semanal",
+    "tramo": "B",
+    "juego": "Thief: The Dark Project Remastered",
+    "resumen": "Remasterización del clásico de 1998; sale el 3 de diciembre.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/thief-the-dark-project-remastered-launches-december-3"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-08-god-of-war-laufey-gematsu",
+    "fecha": "2026-11-08",
+    "cadencia": "semanal",
+    "tramo": "B",
+    "juego": "God of War Laufey",
+    "resumen": "Retrasado al 20 de mayo de 2027.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/god-of-war-laufey-delayed-to-may-20-2027"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-08-pokemon-winds-waves-levelup",
+    "fecha": "2026-11-08",
+    "cadencia": "semanal",
+    "tramo": "B",
+    "juego": "Pokémon Winds & Waves",
+    "resumen": "Furukawa (Nintendo) lo describe como un momento clave para el futuro de Switch 2.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "LevelUp",
+        "url": "https://www.levelup.com/noticias/nintendo-revela-que-la-llegada-de-pokemon-winds-waves-sera-un-momento-clave-para-el-futuro-de-switch-2/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-08-remakes-de-nintendo-levelup",
+    "fecha": "2026-11-08",
+    "cadencia": "semanal",
+    "tramo": "B",
+    "juego": "Remakes de Nintendo",
+    "resumen": "Nintendo dice que hará más remakes tras Ocarina of Time y Star Fox; sin títulos concretos.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "LevelUp",
+        "url": "https://www.levelup.com/noticias/nintendo-hara-mas-remakes-tras-el-exito-de-zelda-ocarina-of-time-y-star-fox-la-compania-habla-de-lo-importantes-que-son-los-relanzamientos/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-08-nagoshi-studio-gematsu",
+    "fecha": "2026-11-08",
+    "cadencia": "semanal",
+    "tramo": "B",
+    "juego": "Nagoshi Studio",
+    "resumen": "Cierra el estudio del creador de Yakuza, propiedad de NetEase.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/nagoshi-studio-shuts-down"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-08-arkane-lyon-aftermath",
+    "fecha": "2026-11-08",
+    "cadencia": "semanal",
+    "tramo": "B",
+    "juego": "Arkane Lyon",
+    "resumen": "El sindicato STJV afirma que Microsoft ha cerrado el estudio; Microsoft no lo ha confirmado.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Aftermath",
+        "url": "https://aftermath.site/arkane-closure-sale-union-stjv/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-08-lunareverse-gematsu",
+    "fecha": "2026-11-08",
+    "cadencia": "semanal",
+    "tramo": "B",
+    "juego": "LunaReverse",
+    "resumen": "Aniplex y CYBIRD anuncian esta novela visual de fantasía oscura para Switch y PC.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/aniplex-and-cybird-announce-dark-fantasy-visual-novel-lunareverse-for-switch-pc"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-08-tales-of-tuscany-gematsu",
+    "fecha": "2026-11-08",
+    "cadencia": "semanal",
+    "tramo": "B",
+    "juego": "Tales of Tuscany",
+    "resumen": "Secuela de Athenian Rhapsody; sale el 2 de febrero de 2027.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/tales-of-tuscany-launches-february-2-2027"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-08-ratchet-clank-ranger-rumble-gematsu",
+    "fecha": "2026-11-08",
+    "cadencia": "semanal",
+    "tramo": "B",
+    "juego": "Ratchet & Clank: Ranger Rumble",
+    "resumen": "Sony cancela el juego para móviles.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/ratchet-clank-ranger-rumble-canceled"
+      }
+    ],
+    "notas": []
   }
 ]

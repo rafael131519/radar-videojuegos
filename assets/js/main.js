@@ -2,7 +2,7 @@
 	'use strict';
 
 	var CADENCIAS = ['diario', 'semanal', 'mensual', 'anual'];
-	var ETIQUETAS = { diario: 'Hoy', semanal: 'Esta semana', mensual: 'Este mes', anual: 'Este año' };
+	var ETIQUETAS = { diario: 'Diario', semanal: 'Semanal', mensual: 'Mensual', anual: 'Anual' };
 	var CHIP_CONFIANZA = {
 		'confirmado oficial': 'chip--confirmado',
 		'fiable': 'chip--fiable',
