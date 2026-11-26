@@ -55,7 +55,7 @@
 
 		if (!eventos.length) {
 			estado.hidden = false;
-			estado.textContent = 'Todavía no hay eventos guardados. El radar diario se ejecuta de lunes a viernes a las 8:05.';
+			estado.textContent = 'Todavía no hay eventos guardados. El radar diario se actualiza cada día antes de las 9:00.';
 			raiz.innerHTML = '';
 			return;
 		}

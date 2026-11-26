@@ -22,7 +22,7 @@ Ver `data/README.md`. Cada evento lleva juego, fecha, periodo, tramo (confirmado
 
 ## Cómo se alimenta
 
-Cuatro tareas programadas (diaria entre semana, semanal, mensual, anual) investigan con búsqueda web, verifican cada dato abriendo la página de origen y escriben los eventos nuevos con `scripts/anadir_eventos.py`, que rechaza cualquier objeto mal formado y evita duplicados por `id`. El resultado se sube a este repositorio, que GitHub Pages sirve sin pasos intermedios.
+Cuatro tareas programadas (diaria, semanal, mensual, anual) investigan con búsqueda web, verifican cada dato abriendo la página de origen y escriben los eventos nuevos con `scripts/anadir_eventos.py`, que rechaza cualquier objeto mal formado y evita duplicados por `id`. El resultado se sube a este repositorio, que GitHub Pages sirve sin pasos intermedios.
 
 ## Monetización
 
