@@ -1,5 +1,145 @@
 [
   {
+    "id": "2026-11-27-hark-the-ghoul-gematsu",
+    "fecha": "2026-11-27",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "HARK THE GHOUL",
+    "resumen": "El dungeon crawler fija su lanzamiento para el 21 de enero de 2027 en PS5, Xbox Series, Switch 2, Switch y PC.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/hark-the-ghoul-launches-january-21-2027-for-ps5-xbox-series-switch-2-switch-and-pc"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-27-retail-hell-gematsu",
+    "fecha": "2026-11-27",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Retail Hell",
+    "resumen": "Feardemic y LEAP Game Studios anuncian este simulador de terror para PS5, Xbox Series y Switch, sin fecha.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/retail-hell-coming-to-ps5-xbox-series-and-switch"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-27-hack-95-gematsu",
+    "fecha": "2026-11-27",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Hack '95",
+    "resumen": "PQube publicará esta aventura de hackeo con cartas de Village Studio, de momento en PC.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/card-based-hacking-adventure-game-hack-95-to-be-published-by-pqube"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-27-fate-extra-record-gematsu",
+    "fecha": "2026-11-27",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Fate/EXTRA Record",
+    "resumen": "Aniplex publica un tráiler de personajes de la facción Gatou del remake de TYPE-MOON y Meteorise.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/fate-extra-record-characters-trailer-gatou-faction"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-27-star-trek-across-the-unknown-opencritic",
+    "fecha": "2026-11-27",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Star Trek: Across the Unknown",
+    "resumen": "Se confirma el regreso de un villano importante de la etapa de Voyager, según una noticia recogida por OpenCritic.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic (noticia de Screen Rant)",
+        "url": "https://opencritic.com/news/40369/star-trek-across-the-unknown-is-officially-reviving-a-major-voyager-era-villain"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-27-pokemon-megaevoluciones-opencritic",
+    "fecha": "2026-11-27",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Pokémon (nuevas Megaevoluciones)",
+    "resumen": "The Pokémon Company presenta nuevas Megaevoluciones; el titular recogido no detalla en qué juego.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic (noticia de Screen Rant)",
+        "url": "https://opencritic.com/news/40370/pok-mon-officially-unveils-new-mega-evolutions"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-27-dreamworks-shrek-2-remastered-opencritic",
+    "fecha": "2026-11-27",
+    "cadencia": "diario",
+    "tramo": "A",
+    "juego": "DreamWorks Shrek 2 Remastered",
+    "resumen": "La remasterización recibe críticas flojas: 49 en OpenCritic, con 4 análisis nuevos esta semana; sin datos de comunidad suficientes.",
+    "puntuacion": 30,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/21745/dreamworks-shrek-2-remastered"
+      },
+      {
+        "texto": "Push Square",
+        "url": "https://www.pushsquare.com/reviews/ps5/shrek-2-remastered"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-27-world-of-warcraft-forever-opencritic",
+    "fecha": "2026-11-27",
+    "cadencia": "diario",
+    "tramo": "A",
+    "juego": "World of Warcraft: Forever",
+    "resumen": "Suma 85 en OpenCritic con 3 análisis nuevos esta semana; Blizzard ya ha retocado la especialización más débil con respec gratis.",
+    "puntuacion": 44,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/21389/world-of-warcraft-forever"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-11-26-hollow-knight-silksong-gematsu",
     "fecha": "2026-11-26",
     "cadencia": "diario",
