@@ -1,5 +1,135 @@
 [
   {
+    "id": "2026-11-28-hollow-knight-silksong-gematsu",
+    "fecha": "2026-11-28",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Hollow Knight: Silksong",
+    "resumen": "Team Cherry fija para el 11 de diciembre la expansión gratuita «Sea of Sorrow», anunciada en el directo Cherry Time! del 27 de noviembre.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/hollow-knight-silksong-free-expansion-sea-of-sorrow-launches-december-11"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-28-the-botanist-and-the-translator-gematsu",
+    "fecha": "2026-11-28",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "The Botanist and the Translator",
+    "resumen": "Aventura de misterio con plantas de Makoto Koji, anunciada para PC dentro del sello Team Cherry Presents.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/team-cherry-presents-and-makoto-koji-announce-plant-mystery-adventure-game-the-botanist-and-the-translator-for-pc"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-28-radio-rain-gematsu",
+    "fecha": "2026-11-28",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Radio Rain",
+    "resumen": "Aventura de plataformas de ambiente melancólico de Studio Stobie, anunciada para PC dentro de Team Cherry Presents.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/team-cherry-presents-and-studio-stobie-announce-moody-platform-adventure-game-radio-rain-for-pc"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-28-blokkan-secret-of-the-walking-city-gematsu",
+    "fecha": "2026-11-28",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Blokkan: Secret of the Walking City",
+    "resumen": "Aventura de puzles y misterio de Rohan Fraser, anunciada para PC dentro de Team Cherry Presents.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/team-cherry-presents-and-rohan-fraser-announce-mystery-puzzle-adventure-game-blokkan-secret-of-the-walking-city-for-pc"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-28-the-streamers-alt-account-labyrinth-gematsu",
+    "fecha": "2026-11-28",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "The Streamer's Alt Account Labyrinth",
+    "resumen": "Sale el 29 de enero de 2027 en PC; la versión de Switch llegará más tarde.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/the-streamers-alt-account-labyrinth-launches-january-29-2027-for-pc-later-for-switch"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-28-final-sin-simulation",
+    "fecha": "2026-11-28",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Final Sin",
+    "resumen": "El desarrollador en solitario Mancer anuncia un roguelike táctico de cartas en el que construyes la mazmorra como Dungeon Master y luego la recorres; previsto para 2027 en PC.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Simulation Daily",
+        "url": "https://simulationdaily.com/news/today-in-gaming-news-november-27-2026"
+      },
+      {
+        "texto": "Steam",
+        "url": "https://store.steampowered.com/app/5609520/Final_Sin/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-28-grand-theft-auto-vi-space4games",
+    "fecha": "2026-11-28",
+    "cadencia": "diario",
+    "tramo": "A",
+    "juego": "Grand Theft Auto VI",
+    "resumen": "Metacritic 99 de crítica frente a 5,7 de usuarios en PS5 (unas 120.000 valoraciones); Metacritic borró notas previas al lanzamiento y hay represalias contra Ocarina of Time.",
+    "puntuacion": 75,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "SPACE4GAMES",
+        "url": "https://space4games.com/en/games-en/gta-6-metacritic-reviews-state-news/"
+      },
+      {
+        "texto": "Windows Central",
+        "url": "https://www.windowscentral.com/gaming/gta-vi-review-roundup-calling-it-the-highest-rated-game-ever-on-metacritic-still-doesnt-do-it-justice"
+      }
+    ],
+    "notas": [
+      "polemica",
+      "divergencia"
+    ]
+  },
+  {
     "id": "2026-11-27-hark-the-ghoul-gematsu",
     "fecha": "2026-11-27",
     "cadencia": "diario",
