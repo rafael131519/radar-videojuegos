@@ -1,5 +1,115 @@
 [
   {
+    "id": "2026-11-29-the-wolf-among-us-remastered-opencritic",
+    "fecha": "2026-11-29",
+    "cadencia": "diario",
+    "tramo": "A",
+    "juego": "The Wolf Among Us Remastered",
+    "resumen": "Llega hoy a Switch tras salir en PC el 29 de octubre; 85 en OpenCritic (30 análisis, 90 % lo recomienda) y 84 en Metacritic; sin datos de comunidad en Steam localizados.",
+    "puntuacion": 54,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/21580/the-wolf-among-us-remastered"
+      },
+      {
+        "texto": "Playnews (Metacritic 84)",
+        "url": "https://www.playnews.gg/en/reviews/the-wolf-among-us-remastered-reviews-metacritic-84-and-scores-from-8-to-9-out-of-10"
+      },
+      {
+        "texto": "EOL, resumen semanal",
+        "url": "https://www.elotrolado.net/noticias/juegos/semana-47-2026"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-29-rockstar-games-dlcompare",
+    "fecha": "2026-11-29",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Rockstar Games (sindicato IWGB)",
+    "resumen": "La plantilla de Rockstar vota un 75,3 % en contra de reconocer al sindicato IWGB (1.163 frente a 381, participación del 93,2 %).",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "DLCompare",
+        "url": "https://www.dlcompare.com/gaming-news"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-29-the-witcher-iv-elotrolado",
+    "fecha": "2026-11-29",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "The Witcher IV",
+    "resumen": "CD Projekt Red firma un acuerdo de marketing con Sony para The Witcher IV.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "EOL, resumen semanal",
+        "url": "https://www.elotrolado.net/noticias/juegos/semana-47-2026"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-29-showa-american-story-elotrolado",
+    "fecha": "2026-11-29",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Showa American Story",
+    "resumen": "Se retrasa al 28 de octubre de 2027.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "EOL, resumen semanal",
+        "url": "https://www.elotrolado.net/noticias/juegos/semana-47-2026"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-29-acts-of-blood-elotrolado",
+    "fecha": "2026-11-29",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Acts of Blood",
+    "resumen": "El brawler de Eksil Team, previsto para el 4 de diciembre en PC, se retrasa a la primavera de 2027.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "EOL, resumen semanal",
+        "url": "https://www.elotrolado.net/noticias/juegos/semana-47-2026"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-11-29-hunger-dlcompare",
+    "fecha": "2026-11-29",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "HUNGER",
+    "resumen": "Lo nuevo de los creadores de Hell Let Loose (GOOD FUN CORP) tiene beta abierta gratuita del 27 al 29 de noviembre y entra en acceso anticipado el 3 de diciembre.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "DLCompare",
+        "url": "https://www.dlcompare.com/gaming-news"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-11-28-hollow-knight-silksong-gematsu",
     "fecha": "2026-11-28",
     "cadencia": "diario",
