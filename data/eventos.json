@@ -1,5 +1,73 @@
 [
   {
+    "id": "2026-12-01-hollow-knight-silksong-sea-of-sorrow-rock",
+    "fecha": "2026-12-01",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Hollow Knight: Silksong – Sea of Sorrow",
+    "resumen": "La expansión gratuita Sea of Sorrow sale el 11 de diciembre de 2026 con nuevo tráiler (pesca y Hornet disparada desde un cañón).",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Rock Paper Shotgun (vía Steam News)",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/rps/1850460852990400"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-01-phantom-blade-zero-gematsu",
+    "fecha": "2026-12-01",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Phantom Blade Zero",
+    "resumen": "S-GAME anuncia nuevo contenido jugable en desarrollo y cifra en más de 4 millones las ventas en 72 horas, con reseñas de Steam que pasan del 79 % al 95 % positivas.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/phantom-blade-zero-new-gameplay-content-in-development"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-01-attack-on-titan-3-gematsu",
+    "fecha": "2026-12-01",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Attack on Titan 3",
+    "resumen": "Koei Tecmo publica la demo el 1 de diciembre; el juego completo sale el 10 de diciembre en PS5, Xbox Series, Switch 2 y PC.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/attack-on-titan-3-demo-launches-december-1"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-01-warhammer-40000-dawn-of-war-iv-opencritic",
+    "fecha": "2026-12-01",
+    "cadencia": "diario",
+    "tramo": "A",
+    "juego": "Warhammer 40,000: Dawn of War IV",
+    "resumen": "Primeras críticas antes del lanzamiento del 3 de diciembre en PC: 83 de media en OpenCritic con 25 análisis y 96 % de recomendación; sin datos de comunidad todavía.",
+    "puntuacion": 37,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-11-30-the-eminence-in-shadow-phantom-echoes-gematsu",
     "fecha": "2026-11-30",
     "cadencia": "diario",
