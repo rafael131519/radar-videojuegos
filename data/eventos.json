@@ -1,5 +1,119 @@
 [
   {
+    "id": "2026-12-02-professor-layton-to-tsukiyomi-no-kaguyahime-gematsu",
+    "fecha": "2026-12-02",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Professor Layton to Tsukiyomi no Kaguyahime",
+    "resumen": "LEVEL-5 anuncia la novena entrega principal de Layton, la primera ambientada en Japón y con una heroína inspirada en la princesa Kaguya; sin plataformas ni fecha.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/professor-layton-to-tsukiyomi-no-kaguyahime-announced"
+      },
+      {
+        "texto": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/level-5-announces-another-professor-layton-game-before-ps5s-new-world-of-steam-is-even-out"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-02-kirby-and-the-world-beyond-gematsu",
+    "fecha": "2026-12-02",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Kirby and the World Beyond",
+    "resumen": "Nintendo fija el lanzamiento en Switch 2 para el 4 de marzo de 2027.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu (ficha del juego)",
+        "url": "https://www.gematsu.com/games/kirby-and-the-world-beyond"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-02-lufia-i-ii-the-sinistrals-saga-gematsu",
+    "fecha": "2026-12-02",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Lufia I & II: The Sinistrals Saga",
+    "resumen": "La recopilación de los dos JRPG de SNES sale el 22 de abril de 2027 en PS5, Switch 2, Switch y PC.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu (portada, 1 dic.)",
+        "url": "https://www.gematsu.com/"
+      },
+      {
+        "texto": "Gematsu (anuncio)",
+        "url": "https://www.gematsu.com/2026/09/lufia-i-ii-the-sinistrals-saga-announced-for-ps5-switch-2-switch-and-pc"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-02-aeterna-lucis-opencritic",
+    "fecha": "2026-12-02",
+    "cadencia": "diario",
+    "tramo": "A",
+    "juego": "Aeterna Lucis",
+    "resumen": "La secuela de Aeterna Noctis, del estudio alicantino Aeternum, llega a la crítica con 81 en OpenCritic antes de su lanzamiento del 3 de diciembre; sin reseñas de Steam aún.",
+    "puntuacion": 42,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/"
+      },
+      {
+        "texto": "Gematsu (fecha)",
+        "url": "https://www.gematsu.com/2026/09/aeterna-lucis-launches-december-3"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-02-dragon-quest-monsters-the-withered-world-opencritic",
+    "fecha": "2026-12-02",
+    "cadencia": "diario",
+    "tramo": "A",
+    "juego": "Dragon Quest Monsters: The Withered World",
+    "resumen": "Media de 74 en OpenCritic con 42 análisis y 64 % de recomendación; sale el 3 de diciembre en PC, PS5, Xbox Series, Switch 2 y Switch.",
+    "puntuacion": 42,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/20825/dragon-quest-monsters-the-withered-world"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-02-hela-of-mice-and-magic-opencritic",
+    "fecha": "2026-12-02",
+    "cadencia": "diario",
+    "tramo": "A",
+    "juego": "Hela: Of Mice & Magic",
+    "resumen": "Aventura cooperativa con 78 en OpenCritic; sin reseñas de Steam suficientes todavía.",
+    "puntuacion": 38,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-12-01-hollow-knight-silksong-sea-of-sorrow-rock",
     "fecha": "2026-12-01",
     "cadencia": "diario",
