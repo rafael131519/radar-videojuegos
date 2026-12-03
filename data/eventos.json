@@ -1,5 +1,166 @@
 [
   {
+    "id": "2026-12-03-marvels-iron-man-gematsu",
+    "fecha": "2026-12-03",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Marvel's Iron Man",
+    "resumen": "EA y Motive anuncian oficialmente Marvel's Iron Man para PS5, Xbox Series y PC, sin fecha, con tráiler de presentación completo previsto para el 3 de diciembre.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/marvels-iron-man-announced-for-ps5-xbox-series-and-pc"
+      },
+      {
+        "texto": "GamingBolt",
+        "url": "https://gamingbolt.com/marvels-iron-man-reveal-trailer-announced-for-december-3rd"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-03-panzer-dragoon-ii-zwei-remake-gematsu",
+    "fecha": "2026-12-03",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Panzer Dragoon II Zwei: Remake",
+    "resumen": "El remake de Panzer Dragoon II Zwei sale el 21 de enero de 2027 en PS5, Xbox Series, Switch 2 y PC.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/panzer-dragoon-ii-zwei-remake-launches-january-21-2027-for-ps5-xbox-series-switch-2-and-pc"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-03-state-of-decay-3-gematsu",
+    "fecha": "2026-12-03",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "State of Decay 3",
+    "resumen": "State of Decay 3 llegará en acceso anticipado a PC el 2 de marzo de 2027.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/state-of-decay-3-launches-in-early-access-for-pc-on-march-2-2027"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-03-juego-sin-titulo-de-absurd-ventures-gematsu",
+    "fecha": "2026-12-03",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Juego sin título de Absurd Ventures",
+    "resumen": "Smilegate publicará el juego AAA de mundo abierto y acción satírica de Absurd Ventures, el estudio de Dan Houser.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/smilegate-to-publish-absurd-ventures-untitled-aaa-open-world-satirical-action-adventure-game"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-03-grand-theft-auto-vi-bloomberg",
+    "fecha": "2026-12-03",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Grand Theft Auto VI",
+    "resumen": "Bloomberg informa de que la plantilla de Rockstar rechazó sindicarse por los incentivos ligados a GTA VI y por tensiones con los organizadores.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-02/rockstar-employees-rejected-union-over-gta-vi-bonuses-tensions-bad-timing"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-03-thief-the-dark-project-remastered-metacritic",
+    "fecha": "2026-12-03",
+    "cadencia": "diario",
+    "tramo": "A",
+    "juego": "Thief: The Dark Project Remastered",
+    "resumen": "Sale el 3 de diciembre con 88 en Metacritic en PC (7 críticas) y 72 en Switch 2 (4 críticas); aún sin datos de comunidad.",
+    "puntuacion": 50,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Metacritic",
+        "url": "https://www.metacritic.com/game/thief-the-dark-project-remastered/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-03-rayman-legends-retold-opencritic",
+    "fecha": "2026-12-03",
+    "cadencia": "diario",
+    "tramo": "A",
+    "juego": "Rayman Legends Retold",
+    "resumen": "Sale el 3 de diciembre con media de 85 en OpenCritic (43 críticas, 88 % recomienda); aún sin datos de comunidad.",
+    "puntuacion": 40,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/20773/rayman-legends-retold"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-03-dragon-quest-monsters-the-withered-world-opencritic",
+    "fecha": "2026-12-03",
+    "cadencia": "diario",
+    "tramo": "A",
+    "juego": "Dragon Quest Monsters: The Withered World",
+    "resumen": "Sale el 3 de diciembre con media de 74 en OpenCritic (45 críticas, 62 % recomienda); aún sin datos de comunidad.",
+    "puntuacion": 42,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/20825/dragon-quest-monsters-the-withered-world"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-03-edge-of-memories-opencritic",
+    "fecha": "2026-12-03",
+    "cadencia": "diario",
+    "tramo": "A",
+    "juego": "Edge of Memories",
+    "resumen": "El JRPG de Midgar Studio recibe críticas mixtas (38 % recomienda en OpenCritic, sin media publicada); la puntuación solo refleja el encaje con el canal.",
+    "puntuacion": 20,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/21823/edge-of-memories/reviews"
+      },
+      {
+        "texto": "Wccftech",
+        "url": "https://wccftech.com/review/edge-of-memories-review-echoes-of-square-enixs-jrpgs-and-nier-held-back-by-the-most-painfully-rough-action-gameplay-of-2026/"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-12-02-professor-layton-to-tsukiyomi-no-kaguyahime-gematsu",
     "fecha": "2026-12-02",
     "cadencia": "diario",
