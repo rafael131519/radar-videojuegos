@@ -1,5 +1,183 @@
 [
   {
+    "id": "2026-12-04-dispatch-season-2-gematsu",
+    "fecha": "2026-12-04",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Dispatch Season 2",
+    "resumen": "AdHoc Studio confirma la segunda temporada con un vídeo en redes que muestra el guion; sin fecha ni plataformas, y el original supera los 5 millones de copias.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/dispatch-season-2-announced"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-04-sea-of-solitude-the-directors-cut-gematsu",
+    "fecha": "2026-12-04",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Sea of Solitude: The Director's Cut",
+    "resumen": "PQube y Jo-Mei anuncian el Director's Cut para PS5, Xbox Series y PC en primavera de 2027.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/sea-of-solitude-the-directors-cut-coming-to-ps5-xbox-series-and-pc-in-spring-2027"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-04-broken-sword-the-smoking-mirror-reforged-gematsu",
+    "fecha": "2026-12-04",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Broken Sword: The Smoking Mirror – Reforged",
+    "resumen": "La remasterización de la segunda aventura gráfica de Broken Sword sale el 21 de enero de 2027 en PC, PS5, Switch, Switch 2, Xbox One y Xbox Series.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/broken-sword-the-smoking-mirror-reforged-launches-january-21-2027"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-04-stranger-than-heaven-gematsu",
+    "fecha": "2026-12-04",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Stranger Than Heaven",
+    "resumen": "SEGA y RGG Studio publican el tráiler de historia del Acto 3 (Minami); el juego sale el 15 de enero de 2027.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu (tráiler)",
+        "url": "https://www.gematsu.com/2026/12/stranger-than-heaven-act-3-minami-story-trailer"
+      },
+      {
+        "texto": "Gematsu (fecha)",
+        "url": "https://www.gematsu.com/2026/06/stranger-than-heaven-launches-january-15-2027"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-04-fourteen-years-of-flames-gematsu",
+    "fecha": "2026-12-04",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Fourteen Years of Flames",
+    "resumen": "Flames Studio (Shenzhen) muestra 12 minutos de este shooter lineal y narrativo sobre la resistencia china de 1931 a 1945, con siete protagonistas y 16 batallas históricas; sin fecha.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/fourteen-years-of-flames-reveal-trailer-screenshots"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-04-alien-trilogy-definitive-edition-gematsu",
+    "fecha": "2026-12-04",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Alien Trilogy: Definitive Edition",
+    "resumen": "Atari y Nightdive Studios anuncian la edición definitiva para PS5, Xbox Series, Switch 2, PS4, Xbox One, Switch y PC.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/alien-trilogy-definitive-edition-announced-for-ps5-xbox-series-switch-2-ps4-xbox-one-switch-and-pc"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-04-breathless-gematsu",
+    "fecha": "2026-12-04",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Breathless",
+    "resumen": "SHHHH Studio anuncia este thriller de terror narrativo en primera persona para PS5, Xbox Series y PC.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/first-person-narrative-horror-thriller-breathless-announced-for-ps5-xbox-series-and-pc"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-04-the-talos-principle-iii-gematsu",
+    "fecha": "2026-12-04",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "The Talos Principle III",
+    "resumen": "Sale el 11 de marzo de 2027 y añade versión de Xbox Series a las de PC y PS5.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/the-talos-principle-iii-adds-xbox-series-version-launches-march-11-2027"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-04-monster-hunter-wilds-switch-2-metacritic",
+    "fecha": "2026-12-04",
+    "cadencia": "diario",
+    "tramo": "A",
+    "juego": "Monster Hunter Wilds (Switch 2)",
+    "resumen": "La versión de Switch 2 sale el 4 de diciembre con 83 en Metacritic (22 críticas, 19 positivas); sin datos de comunidad todavía, puntuación sobre 60 posibles.",
+    "puntuacion": 37,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Metacritic",
+        "url": "https://www.metacritic.com/game/monster-hunter-wilds/critic-reviews/?platform=nintendo-switch-2"
+      },
+      {
+        "texto": "Nintendo Life (resumen de análisis)",
+        "url": "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-are-in-for-monster-hunter-wilds-switch-2-port"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-04-thief-the-dark-project-remastered-opencritic",
+    "fecha": "2026-12-04",
+    "cadencia": "diario",
+    "tramo": "A",
+    "juego": "Thief: The Dark Project Remastered",
+    "resumen": "Con más análisis, OpenCritic lo deja en 78 de media (11 críticas, 64 % recomienda); no he encontrado el dato de reseñas de Steam, puntuación sobre 60 posibles.",
+    "puntuacion": 43,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/21831/thief-the-dark-project-remastered"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-12-03-marvels-iron-man-gematsu",
     "fecha": "2026-12-03",
     "cadencia": "diario",
