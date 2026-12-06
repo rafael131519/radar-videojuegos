@@ -1,5 +1,115 @@
 [
   {
+    "id": "2026-12-06-guns-of-eschaton-opencritic",
+    "fecha": "2026-12-06",
+    "cadencia": "diario",
+    "tramo": "A",
+    "juego": "Guns of Eschaton",
+    "resumen": "Western infernal de Eschatology Entertainment con dirección de arte de Viktor Antonov; 72 en OpenCritic antes de su salida el 8 de diciembre, sin reseñas de Steam todavía.",
+    "puntuacion": 46,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/"
+      },
+      {
+        "texto": "Creative Bloq (4/5)",
+        "url": "https://www.creativebloq.com/reviews/guns-of-eschaton-review-viktor-antonovs-high-noon-hell-is-worth-the-pain"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-06-star-wars-game-awards-notebookcheck",
+    "fecha": "2026-12-06",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Star Wars Jedi 3",
+    "resumen": "Mike Straw (Insider Gaming) espera varios juegos de Star Wars en The Game Awards del 10 de diciembre, con Jedi 3 como el más probable.",
+    "puntuacion": null,
+    "confianza": "rumor de comunidad",
+    "fuentes": [
+      {
+        "texto": "Notebookcheck",
+        "url": "https://www.notebookcheck.net/Leaker-expects-multiple-Star-Wars-games-at-The-Game-Awards-as-Jedi-3-and-KOTOR-Remake-lurk.1468763.0.html"
+      },
+      {
+        "texto": "Insider Gaming Podcast",
+        "url": "https://www.youtube.com/watch?v=Y5NLek5yoMQ&t=2601s"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-06-ghostlights-vice",
+    "fecha": "2026-12-06",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Ghostlights (FromSoftware)",
+    "resumen": "Filtración sin confirmar: nueva IP de FromSoftware dirigida por Masaru Yamamura, soulslike con armaduras mecánicas, que se presentaría en The Game Awards 2026.",
+    "puntuacion": null,
+    "confianza": "rumor de comunidad",
+    "fuentes": [
+      {
+        "texto": "VICE",
+        "url": "https://www.vice.com/en/article/fromsoftware-ghostlights-game-awards-rumor/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-06-merky-bay-gematsu",
+    "fecha": "2026-12-06",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Merky Bay",
+    "resumen": "Alientrap, estudio de Wytchwood, anuncia una aventura acogedora de sirenas para PC, sin fecha.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/cozy-mermaid-adventure-game-merky-bay-announced-for-pc"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-06-mononoke-inn-gematsu",
+    "fecha": "2026-12-06",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Mononoke Inn",
+    "resumen": "No More Robots y Teenage Astronauts anuncian un juego de restaurar una posada de yokais para PC, sin fecha.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/yokai-inn-restoration-game-mononoke-inn-announced-for-pc"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-06-kitaria-fables-2-gematsu",
+    "fecha": "2026-12-06",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Kitaria Fables 2",
+    "resumen": "La secuela de rol y acción fija su salida para el 22 de abril de 2027 en PC, PS5, Switch 2 y Xbox Series.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/kitaria-fables-2-launches-april-22-2027"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-12-05-doom-breaker-gematsu",
     "fecha": "2026-12-05",
     "cadencia": "diario",
