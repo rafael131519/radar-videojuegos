@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026-12-07-remote-control-dandy-gematsu",
+    "fecha": "2026-12-07",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Remote Control Dandy",
+    "resumen": "Grasshopper Manufacture (Suda51) registró en Japón la marca Remote Control Dandy el 26 de noviembre, publicada el 6 de diciembre; el juego de robots original es de Human Entertainment (PS1, 1999).",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/grasshopper-manufacture-trademarks-remote-control-dandy-in-japan"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-07-fire-emblem-fortunes-weave-gematsu",
+    "fecha": "2026-12-07",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Fire Emblem: Fortune's Weave",
+    "resumen": "La segunda oleada del pase de expansión, Godly Aid, sale el 16 de diciembre.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/fire-emblem-fortunes-weave-dlc-expansion-pass-wave-2-godly-aid-launches-december-16"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-12-06-guns-of-eschaton-opencritic",
     "fecha": "2026-12-06",
     "cadencia": "diario",
