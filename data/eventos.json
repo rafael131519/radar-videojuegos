@@ -1,5 +1,119 @@
 [
   {
+    "id": "2026-12-08-resident-evil-veronica-glitched",
+    "fecha": "2026-12-08",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Resident Evil Veronica",
+    "resumen": "Capcom estrenará un nuevo tráiler del remake de Code: Veronica (2027) en The Game Awards del 10 de diciembre.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "GLITCHED (7 dic)",
+        "url": "https://www.glitched.online/all-rumoured-and-confirmed-games-at-the-game-awards-2026-so-far/"
+      },
+      {
+        "texto": "GameGPU",
+        "url": "https://en.gamegpu.com/news/igry/resident-evil-veronica-ofitsialno-pokazhut-na-tseremonii-the-game-awards-10-dekabrya"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-08-stranger-than-heaven-gematsu",
+    "fecha": "2026-12-08",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Stranger Than Heaven",
+    "resumen": "RGG Studio publica el tráiler de historia de los actos 4 (Atami) y 5 (Shinjuku); sale el 15 de enero de 2027 en PS5, Xbox Series y PC, también en Game Pass.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/stranger-than-heaven-act-4-atami-act-5-shinjuku-story-trailer"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-08-back-4-blood-2-gematsu",
+    "fecha": "2026-12-08",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Back 4 Blood 2",
+    "resumen": "Aparece en SteamDB una beta cerrada de Back 4 Blood 2, a dos días de The Game Awards.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/back-4-blood-2-closed-beta-test-appears-on-steamdb"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-08-onimusha-way-of-the-sword-gematsu",
+    "fecha": "2026-12-08",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Onimusha: Way of the Sword",
+    "resumen": "Capcom anuncia que supera los 2 millones de unidades vendidas tres meses después de su lanzamiento del 4 de septiembre.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/onimusha-way-of-the-sword-sales-top-two-million"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-08-persona-6-glitched",
+    "fecha": "2026-12-08",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Persona 6",
+    "resumen": "Se especula con su presencia en The Game Awards por la actualización de un dominio web; sin confirmación de Atlus.",
+    "puntuacion": null,
+    "confianza": "rumor de comunidad",
+    "fuentes": [
+      {
+        "texto": "GLITCHED",
+        "url": "https://www.glitched.online/all-rumoured-and-confirmed-games-at-the-game-awards-2026-so-far/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-08-professor-layton-and-the-new-world-of-steam-famitsu",
+    "fecha": "2026-12-08",
+    "cadencia": "diario",
+    "tramo": "A",
+    "juego": "Professor Layton and the New World of Steam",
+    "resumen": "Famitsu le da 32/40 antes de su salida del 10 de diciembre; puntuación parcial sin OpenCritic, Metacritic ni reseñas de Steam todavía.",
+    "puntuacion": 50,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Twisted Voxel (Famitsu 32/40)",
+        "url": "https://twistedvoxel.com/professor-layton-and-the-new-world-of-steam-famitsu-review/"
+      },
+      {
+        "texto": "Nintendo Everything",
+        "url": "https://nintendoeverything.com/professor-layton-and-the-new-world-of-steam-gets-first-review/"
+      },
+      {
+        "texto": "Vandal (fecha)",
+        "url": "https://vandal.elespanol.com/noticia/2026252035/el-regreso-del-profesor-layton-concreta-fecha-y-promete-la-mayor-seleccion-de-puzles-de-la-historia-de-la-saga/"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-12-07-remote-control-dandy-gematsu",
     "fecha": "2026-12-07",
     "cadencia": "diario",
