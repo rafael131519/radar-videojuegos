@@ -1,5 +1,127 @@
 [
   {
+    "id": "2026-12-09-ghostlights-earlygame",
+    "fecha": "2026-12-09",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Ghostlights (FromSoftware)",
+    "resumen": "Rumor de una nueva IP de FromSoftware que mezcla Armored Core y soulslike, atribuido al insider chino Longqi Bangbangtang en Bilibili, sin post verificable.",
+    "puntuacion": null,
+    "confianza": "rumor de comunidad",
+    "fuentes": [
+      {
+        "texto": "EarlyGame",
+        "url": "https://earlygame.com/news/entertainment/game-awards-2026-rumor-roundup"
+      },
+      {
+        "texto": "Wccftech",
+        "url": "https://wccftech.com/the-game-awards-2026-where-to-watch-all-nominees-what-to-expect/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-09-final-fantasy-xvii-earlygame",
+    "fecha": "2026-12-09",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Final Fantasy XVII",
+    "resumen": "Post anónimo de Reddit asegura revelación en The Game Awards con ventana 2028 y protagonista femenina con estoque y poderes de viento.",
+    "puntuacion": null,
+    "confianza": "rumor de comunidad",
+    "fuentes": [
+      {
+        "texto": "EarlyGame",
+        "url": "https://earlygame.com/news/entertainment/game-awards-2026-rumor-roundup"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-09-the-witcher-4-wccftech",
+    "fecha": "2026-12-09",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "The Witcher 4",
+    "resumen": "Wccftech lo da como presencia confirmada o insinuada en The Game Awards del 10 de diciembre, a partir de pistas de CD Projekt Red.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Wccftech",
+        "url": "https://wccftech.com/the-game-awards-2026-where-to-watch-all-nominees-what-to-expect/"
+      },
+      {
+        "texto": "EarlyGame",
+        "url": "https://earlygame.com/news/entertainment/game-awards-2026-rumor-roundup"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-09-star-wars-kotor-remake-wccftech",
+    "fecha": "2026-12-09",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Star Wars: Knights of the Old Republic Remake",
+    "resumen": "Un filtrador apunta a una nueva presentación del remake en The Game Awards; rumor recurrente sin fuente con historial.",
+    "puntuacion": null,
+    "confianza": "rumor de comunidad",
+    "fuentes": [
+      {
+        "texto": "Wccftech",
+        "url": "https://wccftech.com/the-game-awards-2026-where-to-watch-all-nominees-what-to-expect/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-09-spyro-a-realm-beyond-gematsu",
+    "fecha": "2026-12-09",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Spyro: A Realm Beyond",
+    "resumen": "Activision y Toys for Bob lo enseñarán en The Game Awards; Wccftech indica que las reservas se abrirían tras la gala.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/tag/the-game-awards-2026"
+      },
+      {
+        "texto": "Wccftech",
+        "url": "https://wccftech.com/the-game-awards-2026-where-to-watch-all-nominees-what-to-expect/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-09-attack-on-titan-3-opencritic",
+    "fecha": "2026-12-09",
+    "cadencia": "diario",
+    "tramo": "A",
+    "juego": "Attack on Titan 3",
+    "resumen": "OpenCritic 77 con salida en PC listada el 9 de diciembre; la crítica destaca el combate y señala la historia como lastre. Puntuación parcial sin datos de Steam (43 de 60 posibles).",
+    "puntuacion": 43,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/"
+      },
+      {
+        "texto": "Absolute Geeks",
+        "url": "https://www.absolutegeeks.com/games/gaming-reviews/attack-on-titan-3-review-great-action-but-the-story-drags-it-down/"
+      },
+      {
+        "texto": "dlcompare",
+        "url": "https://www.dlcompare.com/gaming-news/this-week-s-video-game-releases-december-2026-week-50"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-12-08-resident-evil-veronica-glitched",
     "fecha": "2026-12-08",
     "cadencia": "diario",
