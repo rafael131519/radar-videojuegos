@@ -1,5 +1,153 @@
 [
   {
+    "id": "2026-12-10-kingdom-hearts-iv-gematsu",
+    "fecha": "2026-12-10",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Kingdom Hearts IV",
+    "resumen": "Aparece en el registro EIDR un 'Kingdom Hearts IV – The Game Awards Trailer' registrado el 24 de noviembre con estreno el 10 de diciembre en Disney+; no hay confirmación de Square Enix.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/multiple-disney-owned-ip-game-trailers-registered-in-eidr-ahead-of-the-game-awards-2026"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-10-star-wars-knights-of-the-old-republic-remake-gematsu",
+    "fecha": "2026-12-10",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Star Wars: Knights of the Old Republic Remake",
+    "resumen": "El registro EIDR incluye un 'Announcement Trailer' del remake con estreno el 10 de diciembre, lo que refuerza el rumor de su reaparición en The Game Awards.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/multiple-disney-owned-ip-game-trailers-registered-in-eidr-ahead-of-the-game-awards-2026"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-10-the-simpsons-hit-and-run-gematsu",
+    "fecha": "2026-12-10",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "The Simpsons: Hit & Run",
+    "resumen": "El registro EIDR incluye un 'Announcement Trailer' de The Simpsons: Hit & Run con estreno el 10 de diciembre; no se sabe si es remake o remasterización.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/multiple-disney-owned-ip-game-trailers-registered-in-eidr-ahead-of-the-game-awards-2026"
+      },
+      {
+        "texto": "Twisted Voxel",
+        "url": "https://twistedvoxel.com/game-awards-2026-leaks-kotor-remake-simpsons-marvel-rivals/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-10-injustice-3-push",
+    "fecha": "2026-12-10",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Injustice 3",
+    "resumen": "Se filtran arte y capturas del próximo juego de NetherRealm (Superman malvado frente a Batman); el titular de derechos reclamó las imágenes y Insider Gaming lo describe como el cierre del arco argumental.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/mortal-kombat-dev-netherrealms-next-game-leaked-ahead-of-the-game-awards"
+      },
+      {
+        "texto": "Insider Gaming",
+        "url": "https://insider-gaming.com/injustice-3-screenshots-leak-ahead-of-the-game-awards/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-10-apps-de-prueba-steamdb-shattered",
+    "fecha": "2026-12-10",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Apps de prueba en SteamDB (Kojima Productions, Capcom, Square Enix, Rockstar North)",
+    "resumen": "El 9 de diciembre aparecen en SteamDB entradas ValveTestApp sin título ligadas a Kojima Productions, Capcom, Square Enix y Rockstar North; nada las vincula todavía a The Game Awards.",
+    "puntuacion": null,
+    "confianza": "rumor de comunidad",
+    "fuentes": [
+      {
+        "texto": "Shattered",
+        "url": "https://shattered.io/game-awards-2026-leak-steamdb-valvetestapp-square-enix-capcom-rockstar-kojima-dec-9/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-10-a-wasteland-full-of-cats-gematsu",
+    "fecha": "2026-12-10",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "A Wasteland Full of Cats",
+    "resumen": "DEVCATS y Bethesda anuncian y lanzan en PC un juego de objetos ocultos ambientado en Fallout.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-10-dokev-gematsu",
+    "fecha": "2026-12-10",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "DokeV",
+    "resumen": "Pearl Abyss enseñará nuevo gameplay de DokeV el 16 de diciembre y publica un teaser.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-10-guns-of-eschaton-steam",
+    "fecha": "2026-12-10",
+    "cadencia": "diario",
+    "tramo": "A",
+    "juego": "Guns of Eschaton",
+    "resumen": "Tras su salida, Steam marca 76 % positivas sobre 282 reseñas (por debajo del mínimo de 500) y PC Gamer le da 82; OpenCritic 72.",
+    "puntuacion": 46,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Steam",
+        "url": "https://store.steampowered.com/app/3734220"
+      },
+      {
+        "texto": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/guns-of-eschaton-review/"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-12-09-ghostlights-earlygame",
     "fecha": "2026-12-09",
     "cadencia": "diario",
