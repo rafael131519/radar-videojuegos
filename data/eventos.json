@@ -1,5 +1,182 @@
 [
   {
+    "id": "2026-12-11-armored-core-prisoners-vigil-bandai",
+    "fecha": "2026-12-11",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Armored Core: Prisoner's Vigil",
+    "resumen": "FromSoftware y Bandai Namco lo anuncian en The Game Awards para 2027 en PS5, Xbox Series y PC, con cooperativo y juego cruzado.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Bandai Namco",
+        "url": "https://www.bandainamcoent.com/news/armored-core-prisoners-vigil-a-new-entry-in-the-franchise-coming-2027"
+      },
+      {
+        "texto": "Siliconera",
+        "url": "https://www.siliconera.com/new-fromsoftware-armored-core-is-prisoners-vigil/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-11-bioshock-memento-mori-vice",
+    "fecha": "2026-12-11",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "BioShock: Memento Mori",
+    "resumen": "2K presenta en The Game Awards el título de BioShock 4 con un teaser sin fecha y anuncia un remake desde cero del BioShock original para 2028.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "VICE",
+        "url": "https://www.vice.com/en/article/bioshock-memento-mori-bioshock-remake-game-awards/"
+      },
+      {
+        "texto": "PC Gamer",
+        "url": "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-11-the-witcher-4-pc",
+    "fecha": "2026-12-11",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "The Witcher 4",
+    "resumen": "CD Projekt Red estrena en The Game Awards un tráiler cinemático centrado en Ciri; sin fecha oficial.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/rpg/the-witcher-4-got-a-surprise-reveal-at-the-game-awards-and-this-one-is-all-about-ciri"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-11-judas-pc",
+    "fecha": "2026-12-11",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Judas",
+    "resumen": "El juego de Ken Levine (Ghost Story Games) reaparece en The Game Awards con ventana de 2027.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "PC Gamer",
+        "url": "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-11-star-wars-knights-of-the-old-republic-remake-pc",
+    "fecha": "2026-12-11",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Star Wars: Knights of the Old Republic Remake",
+    "resumen": "Tras filtrarse su página en Microsoft Store, el remake reaparece en The Game Awards a cargo de Saber Interactive, sin fecha.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "PC Gamer",
+        "url": "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+      },
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/star-wars-knights-of-the-old-republic-remake-microsoft-store-page-appears-with-trailer-screenshots"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-11-kingdom-hearts-iv-tom",
+    "fecha": "2026-12-11",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Kingdom Hearts IV",
+    "resumen": "Nuevo tráiler en The Game Awards con mundos de Zootopia y la Mansión Encantada; ventana de finales de 2027.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Tom's Guide",
+        "url": "https://www.tomsguide.com/news/live/game-awards-2026-live-updates"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-11-grand-theft-auto-vi-pc",
+    "fecha": "2026-12-11",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Grand Theft Auto VI",
+    "resumen": "Gana el GOTY de The Game Awards 2026 además de Mejor Narrativa, Banda Sonora, Diseño de Audio e Interpretación (Manni L. Perez como Lucia).",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "PC Gamer",
+        "url": "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+      },
+      {
+        "texto": "Tom's Guide",
+        "url": "https://www.tomsguide.com/news/live/game-awards-2026-live-updates"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-11-injustice-3-pc",
+    "fecha": "2026-12-11",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Injustice 3",
+    "resumen": "WB Games lo confirma en The Game Awards con fecha 27 de abril de 2027, un día después de la filtración de arte.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "PC Gamer",
+        "url": "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-11-professor-layton-and-the-new-world-of-steam-gematsu",
+    "fecha": "2026-12-11",
+    "cadencia": "diario",
+    "tramo": "A",
+    "juego": "Professor Layton and the New World of Steam",
+    "resumen": "Supera las 500.000 unidades; Metacritic aún sin nota (0 críticas) y solo consta Famitsu 32/40. Puntuación parcial: 24/30 crítica (Famitsu) + 25/30 encaje, sin datos de comunidad.",
+    "puntuacion": 49,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/professor-layton-and-the-new-world-of-steam-sales-top-500000"
+      },
+      {
+        "texto": "Metacritic",
+        "url": "https://legacy.prod.metacritic.com/game/pc/professor-layton-and-the-new-world-of-steam"
+      },
+      {
+        "texto": "Twisted Voxel (Famitsu)",
+        "url": "https://twistedvoxel.com/professor-layton-and-the-new-world-of-steam-famitsu-review/"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-12-10-kingdom-hearts-iv-gematsu",
     "fecha": "2026-12-10",
     "cadencia": "diario",
