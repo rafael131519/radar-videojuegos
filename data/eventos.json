@@ -1,5 +1,128 @@
 [
   {
+    "id": "2026-12-12-final-fantasy-vii-revelation-siliconera",
+    "fecha": "2026-12-12",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Final Fantasy VII Revelation",
+    "resumen": "Tras The Game Awards se confirma la presencia de Kadaj (Advent Children) y se publican los requisitos de PC: 250 GB en SSD y 4K a 60 fps con RTX 5070 Ti; sale el 8 de abril de 2027.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Siliconera",
+        "url": "https://www.siliconera.com/ffvii-revelation-pc-specs-show-60fps-at-4k-is-possible/"
+      },
+      {
+        "texto": "Automaton (fecha oficial)",
+        "url": "https://automaton-media.com/en/news/final-fantasy-7-revelation-officially-launches-april-8-2027-concluding-the-remake-trilogy/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-12-resident-evil-veronica-gematsu",
+    "fecha": "2026-12-12",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Resident Evil Veronica",
+    "resumen": "Capcom fija el remake de Code: Veronica para otoño de 2027 en PS5, Xbox Series, Switch 2 y PC con un segundo tráiler y capturas.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/resident-evil-veronica-launches-in-fall-2027"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-12-persona-6-gematsu",
+    "fecha": "2026-12-12",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Persona 6",
+    "resumen": "ATLUS deja ver al protagonista en la actuación por el 30 aniversario de Persona en The Game Awards; historia nueva en el Japón actual, sin fecha, para PS5, Xbox Series, Switch 2 y PC.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/persona-6-protagonist-appearance-teased"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-12-ace-attorney-next-chapter-gematsu",
+    "fecha": "2026-12-12",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Ace Attorney: Next Chapter",
+    "resumen": "Capcom anuncia la primera entrega principal desde 2017, dirigida y escrita por Shu Takumi, sobre los orígenes de la saga; sin fecha, para PS5, Xbox Series, Switch 2 y PC.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/ace-attorney-next-chapter-announced-for-ps5-xbox-series-switch-2-and-pc"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-12-lost-order-siliconera",
+    "fecha": "2026-12-12",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Lost Order",
+    "resumen": "El RPG de Cygames con Yasumi Matsuno como director, anunciado en 2016, reaparece en The Game Awards con salida en 2027 en PC, Android e iOS como gratuito.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Siliconera",
+        "url": "https://www.siliconera.com/lost-order-finally-launches-in-2027/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-12-mega-man-dual-override-siliconera",
+    "fecha": "2026-12-12",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Mega Man: Dual Override",
+    "resumen": "Capcom anuncia un directo por el aniversario de Mega Man el 16 de diciembre a las 23:00 (hora peninsular) en el que dará la fecha de Dual Override y novedades de otros juegos de la saga.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Siliconera",
+        "url": "https://www.siliconera.com/mega-man-dual-override-release-date-coming-in-anniversary-special-stream/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-12-stranger-than-heaven-siliconera",
+    "fecha": "2026-12-12",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Stranger Than Heaven",
+    "resumen": "SEGA programa un Spotlight con gameplay para el 5 de enero de 2027, en YouTube y en 12 cines Alamo Drafthouse; el juego sale el 15 de enero.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Siliconera",
+        "url": "https://www.siliconera.com/stranger-than-heaven-spotlight-will-be-online-and-at-alamo-drafthouse/"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-12-11-armored-core-prisoners-vigil-bandai",
     "fecha": "2026-12-11",
     "cadencia": "diario",
