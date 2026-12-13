@@ -1,5 +1,60 @@
 [
   {
+    "id": "2026-12-13-manor-lords-vandal",
+    "fecha": "2026-12-13",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Manor Lords",
+    "resumen": "El creador de Manor Lords descarta el doblaje con IA y opta por otra vía de localización, según Vandal (12 de diciembre).",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026346010/el-creador-de-manor-lords-rechaza-el-doblaje-con-ia-porque-encontro-una-opcion-mejor-y-el-resultado-lo-demuestra/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-13-attack-on-titan-3-gamespark",
+    "fecha": "2026-12-13",
+    "cadencia": "diario",
+    "tramo": "A",
+    "juego": "Attack on Titan 3",
+    "resumen": "Metacritic marca 81 en PC (10 críticas) y 72 en PS5 (20 críticas); OpenCritic 75. Sin datos de Steam localizados: puntuación parcial sobre 60 posibles.",
+    "puntuacion": 43,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Gamespark (recopilación de notas)",
+        "url": "https://en.gamespark.jp/article/2026/12/11/3288.html"
+      },
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-13-barbie-rewind-opencritic",
+    "fecha": "2026-12-13",
+    "cadencia": "diario",
+    "tramo": "A",
+    "juego": "Barbie Rewind",
+    "resumen": "Salió el 11 de diciembre con 67 en OpenCritic (Fair); sin datos de Steam y poco encaje con el canal. Puntuación parcial sobre 60 posibles.",
+    "puntuacion": 25,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-12-12-final-fantasy-vii-revelation-siliconera",
     "fecha": "2026-12-12",
     "cadencia": "diario",
