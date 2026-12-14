@@ -1,5 +1,81 @@
 [
   {
+    "id": "2026-12-14-mega-man-dual-override-gematsu",
+    "fecha": "2026-12-14",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Mega Man: Dual Override",
+    "resumen": "Capcom emite el 16 de diciembre (23:00 hora peninsular) un especial de 30 minutos por el 39.º aniversario de Mega Man con la fecha de Dual Override, previsto para primavera de 2027.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://gematsu.com/2026/12/mega-man-anniversary-special-broadcast-set-for-december-16"
+      },
+      {
+        "texto": "Time Extension",
+        "url": "https://www.timeextension.com/news/2026/12/mega-man-anniversary-stream-scheduled-for-dec-16-bringing-new-details-on-mega-man-dual-override"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-14-romance-of-the-three-kingdoms-xv-gematsu",
+    "fecha": "2026-12-14",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Romance of the Three Kingdoms XV",
+    "resumen": "Koei Tecmo anunció el 12 de diciembre la decimoquinta entrega numerada de la saga de estrategia; sin fecha ni plataformas en la nota consultada.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu (archivo de diciembre)",
+        "url": "https://www.gematsu.com/2026/12"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-14-hogwarts-legacy-2-screen",
+    "fecha": "2026-12-14",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Hogwarts Legacy 2",
+    "resumen": "La secuela, confirmada por Warner Bros. Discovery en agosto, no apareció en The Game Awards 2026 y parte de la comunidad lo critica; sigue sin título, fecha ni plataformas.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Screen Rant vía OpenCritic",
+        "url": "https://opencritic.com/news/41430/hogwarts-legacy-2-fans-left-disappointed-following-official-reveal-event"
+      },
+      {
+        "texto": "Collider",
+        "url": "https://collider.com/hogwarts-legacy-2-announced-fan-reactions/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-14-attack-on-titan-3-opencritic",
+    "fecha": "2026-12-14",
+    "cadencia": "diario",
+    "tramo": "A",
+    "juego": "Attack on Titan 3",
+    "resumen": "Salió el 9 de diciembre con 75 de media en OpenCritic (29 análisis, 62 % lo recomienda); puntuación parcial sin dato de comunidad.",
+    "puntuacion": 43,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/21305/attack-on-titan-3"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-12-13-manor-lords-vandal",
     "fecha": "2026-12-13",
     "cadencia": "diario",
