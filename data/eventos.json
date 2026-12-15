@@ -1,5 +1,64 @@
 [
   {
+    "id": "2026-12-15-digimon-story-time-stranger-siliconera",
+    "fecha": "2026-12-15",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Digimon Story: Time Stranger",
+    "resumen": "Bandai Namco publica el tráiler de historia de la expansión 'A Hero's Eternal Legacy', prevista para 2027.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Siliconera",
+        "url": "https://www.siliconera.com/latest/"
+      },
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-15-type-moon-nochevieja-siliconera",
+    "fecha": "2026-12-15",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Type-Moon (emisión de Nochevieja)",
+    "resumen": "Type-Moon anuncia una emisión en directo de Nochevieja, la primera que hace en ese formato; sin juegos confirmados.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Siliconera",
+        "url": "https://www.siliconera.com/latest/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-15-warhammer-40000-dawn-of-war-iv-gamerfuzion",
+    "fecha": "2026-12-15",
+    "cadencia": "diario",
+    "tramo": "A",
+    "juego": "Warhammer 40,000: Dawn of War IV",
+    "resumen": "84 en OpenCritic (51 críticas) y 84 en Metacritic PC; Steam baja del 86 % al 79 % positivo (8.045 reseñas) por quejas de equilibrio, desconexiones y cierres.",
+    "puntuacion": 67,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "GamerFuzion (datos a 13-dic)",
+        "url": "https://www.gamerfuzion.com/dawn-of-war-4-reviews-metacritic-opencritic-steam-rating-drop/"
+      },
+      {
+        "texto": "Siliconera (análisis)",
+        "url": "https://www.siliconera.com/latest/"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-12-14-mega-man-dual-override-gematsu",
     "fecha": "2026-12-14",
     "cadencia": "diario",
