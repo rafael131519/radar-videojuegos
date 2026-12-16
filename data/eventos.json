@@ -1,5 +1,106 @@
 [
   {
+    "id": "2026-12-16-mega-man-dual-override-gematsu",
+    "fecha": "2026-12-16",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Mega Man: Dual Override",
+    "resumen": "Capcom emite hoy a las 23:00 (hora peninsular) un especial de 30 minutos por el 39 aniversario de Mega Man con la fecha de lanzamiento de Dual Override (primavera de 2027) y planes para el 40 aniversario.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://gematsu.com/2026/12/mega-man-anniversary-special-broadcast-set-for-december-16"
+      },
+      {
+        "texto": "Siliconera",
+        "url": "https://siliconera.com/mega-man-dual-override-release-date-coming-in-anniversary-special-stream"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-16-metroid-ravenous-gematsu",
+    "fecha": "2026-12-16",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Metroid Ravenous",
+    "resumen": "Nintendo anuncia un Direct dedicado a Metroid Ravenous el 7 de enero de 2027; el juego sale el 28 de enero en Switch 2.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/metroid-ravenous-direct-set-for-january-7-2027"
+      },
+      {
+        "texto": "Siliconera",
+        "url": "https://www.siliconera.com/metroid-ravenous-direct-details-gameplay-in-january/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-16-tales-of-the-abyss-reprise-gematsu",
+    "fecha": "2026-12-16",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Tales of the Abyss Reprise",
+    "resumen": "Bandai Namco publica el primer vídeo 'Tales Untold' con el equipo original y el de la reimaginación; combate inspirado en Scarlet Nexus, salida en 2027 en PS5, Xbox Series, Switch 2 y PC.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/tales-of-the-abyss-reprise-tales-untold-1-from-abyss-to-reprise-video"
+      },
+      {
+        "texto": "Siliconera",
+        "url": "https://www.siliconera.com/tales-of-the-abyss-reprise-combat-inspired-by-scarlet-nexus/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-16-terranigma-gematsu",
+    "fecha": "2026-12-16",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Terranigma",
+    "resumen": "Square Enix publica el tráiler 'New Arrangements' de la nueva versión de Terranigma, que sale el 14 de enero de 2027 en PS5, Xbox Series, Switch 2, PS4, Switch y PC.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/terranigma-new-arrangements-trailer"
+      },
+      {
+        "texto": "Gematsu (fecha)",
+        "url": "https://www.gematsu.com/2026/09/terranigma-launches-january-14-2027"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-16-wei-qing-gematsu",
+    "fecha": "2026-12-16",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Wei Qing",
+    "resumen": "Anunciado para PC un RPG de acción histórico chino centrado en Wei Qing; no he verificado estudio ni ventana de lanzamiento.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/chinese-historical-action-rpg-wei-qing-announced-for-pc"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-12-15-digimon-story-time-stranger-siliconera",
     "fecha": "2026-12-15",
     "cadencia": "diario",
