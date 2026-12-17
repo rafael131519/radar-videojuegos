@@ -1,5 +1,98 @@
 [
   {
+    "id": "2026-12-17-dokev-gematsu",
+    "fecha": "2026-12-17",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "DokeV",
+    "resumen": "Pearl Abyss fija la salida en 2028 para PS5, Xbox Series y PC y publica un tráiler de juego.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/dokev-launches-in-2028-for-ps5-xbox-series-and-pc-gameplay-trailer"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-17-mega-man-dual-override-siliconera",
+    "fecha": "2026-12-17",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Mega Man: Dual Override",
+    "resumen": "Capcom anuncia en el directo del aniversario de Mega Man que sale el 23 de abril de 2027 en Switch, Switch 2, PS4, PS5, Xbox One, Xbox Series y PC.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Siliconera",
+        "url": "https://www.siliconera.com/mega-man-dual-override-release-date-set/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-17-into-the-dead-our-darkest-days-gematsu",
+    "fecha": "2026-12-17",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Into the Dead: Our Darkest Days",
+    "resumen": "Fecha de lanzamiento fijada para el 10 de marzo de 2027.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/into-the-dead-our-darkest-days-launches-march-10-2027"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-17-palworld-palfarm-siliconera",
+    "fecha": "2026-12-17",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Palworld: Palfarm",
+    "resumen": "Entrevista con los desarrolladores: el spin-off de granja tendrá romance y Pals que hablan.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Siliconera",
+        "url": "https://www.siliconera.com/palworld-palfarm-will-feature-romance-talking-pals/"
+      },
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/palworld-palfarm-reveals-new-details-in-developer-interview"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-17-steins-gate-re-boot-opencritic",
+    "fecha": "2026-12-17",
+    "cadencia": "diario",
+    "tramo": "A",
+    "juego": "Steins;Gate Re:Boot",
+    "resumen": "Siliconera publica el 16 de diciembre su análisis de la versión de Switch 2 con un 9; OpenCritic 82 (62 críticos, 81 % recomiendan). Sin dato de comunidad: puntuación sobre 60 posibles.",
+    "puntuacion": 53,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/21027/view"
+      },
+      {
+        "texto": "Siliconera",
+        "url": "https://www.siliconera.com/review-steinsgate-reboot-offers-another-look-at-a-phenomenal-story/"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-12-16-mega-man-dual-override-gematsu",
     "fecha": "2026-12-16",
     "cadencia": "diario",
