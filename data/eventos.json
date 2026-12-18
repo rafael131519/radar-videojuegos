@@ -1,5 +1,128 @@
 [
   {
+    "id": "2026-12-18-the-legend-of-heroes-trails-beyond-the-horizon-ii-gematsu",
+    "fecha": "2026-12-18",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "The Legend of Heroes: Trails beyond the Horizon II",
+    "resumen": "Falcom anuncia en su nota a inversores la secuela directa de Trails beyond the Horizon y cierre del arco de Calvard, para 2027 en Japón en PS5, Switch 2 y PC.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/the-legend-of-heroes-trails-beyond-the-horizon-ii-announced-for-ps5-switch-2-and-pc"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-18-trails-in-the-sky-the-3rd-y-trails-from-zero-remakes-gematsu",
+    "fecha": "2026-12-18",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Trails in the Sky the 3rd y Trails from Zero (remakes)",
+    "resumen": "Falcom confirma los remakes de Trails in the Sky the 3rd y Trails from Zero, sin fecha ni plataformas todavía.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/the-legend-of-heroes-trails-in-the-sky-the-3rd-and-the-legend-of-heroes-trails-from-zero-remakes-announced"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-18-storybook-series-the-liar-princess-the-cruel-king-gematsu",
+    "fecha": "2026-12-18",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Storybook Series: The Liar Princess / The Cruel King",
+    "resumen": "Anunciado para PS5, Switch 2 y Switch un nuevo título de la línea de cuentos de NIS, sin fecha en el titular.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/storybook-series-the-liar-princess-the-cruel-king-announced-for-ps5-switch-2-and-switch"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-18-stranger-than-heaven-gematsu",
+    "fecha": "2026-12-18",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Stranger Than Heaven",
+    "resumen": "Ya está disponible una demo de prólogo en PS5 y Xbox Series.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/stranger-than-heaven-prologue-demo-now-available-for-ps5-xbox-series"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-18-bloodstained-the-scarlet-engagement-gematsu",
+    "fecha": "2026-12-18",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Bloodstained: The Scarlet Engagement",
+    "resumen": "ArtPlay publica el primer episodio de vídeos sobre historia y personajes.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/bloodstained-the-scarlet-engagement-artplay-presents-episode-1-story-and-characters-video"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-18-gungrave-gore-blood-heat-gematsu",
+    "fecha": "2026-12-18",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Gungrave G.O.R.E: Blood Heat",
+    "resumen": "Fecha de lanzamiento fijada para el 25 de marzo de 2027.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/gungrave-gore-blood-heat-launches-march-25-2027"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-18-reanimal-red-flags-opencritic",
+    "fecha": "2026-12-18",
+    "cadencia": "diario",
+    "tramo": "A",
+    "juego": "REANIMAL: Red Flags",
+    "resumen": "Segundo DLC de Tarsier, lanzado el 15 de diciembre; OpenCritic solo recoge una crítica (Cubed3, 7/10) y no hay porcentaje de Steam localizado, así que la puntuación es parcial (sobre 60).",
+    "puntuacion": 48,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/21910/reanimal-red-flags"
+      },
+      {
+        "texto": "Gematsu",
+        "url": "https://gematsu.com/2026/12/reanimal-dlc-red-flags-now-available"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-12-17-dokev-gematsu",
     "fecha": "2026-12-17",
     "cadencia": "diario",
