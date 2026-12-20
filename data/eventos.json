@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026-12-20-halo-pelicula-gematsu",
+    "fecha": "2026-12-20",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Halo (película) y Warcraft (serie)",
+    "resumen": "Xbox y Skydance amplían su acuerdo para producir una película de Halo y una serie de Warcraft con Jonathan Nolan y Lisa Joy como productores ejecutivos; sin fecha ni distribuidora.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/xbox-expands-partnership-with-skydance-to-develop-halo-film-warcraft-tv-series"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-20-naruto-ninja-duel-gematsu",
+    "fecha": "2026-12-20",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Naruto: Ninja Duel",
+    "resumen": "Bandai Namco confirma para 2027 la versión global de Naruto Mobile (MoreFun Studios, Tencent), lucha free-to-play para iOS y Android con modo historia hasta la Gran Guerra Ninja.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/naruto-ninja-duel-launches-in-2027-worldwide"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-12-19-007-first-light-secuela-gematsu",
     "fecha": "2026-12-19",
     "cadencia": "diario",
