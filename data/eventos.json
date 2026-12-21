@@ -1,5 +1,43 @@
 [
   {
+    "id": "2026-12-21-jujutsu-kaisen-rumble-survivaton-gematsu",
+    "fecha": "2026-12-21",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Jujutsu Kaisen Rumble: Survivaton",
+    "resumen": "En Jump Festa 2027 se muestran Panda y Aoi Todo como personajes de lanzamiento del survivors-royale para 8 jugadores de poncle, previsto para 2027 en Switch 2, PS5, Xbox Series y Steam sin fecha concreta.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/jujutsu-kaisen-rumble-survivaton-adds-panda-aoi-todo"
+      },
+      {
+        "texto": "Anime Updates (resumen Jump Festa día 1)",
+        "url": "https://animeupdates.com/news/jump-festa-2027-day-1-all-major-anime-manga-and-game-announcements"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-21-naruto-card-game-anime",
+    "fecha": "2026-12-21",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Naruto Card Game",
+    "resumen": "Anunciado en Jump Festa 2027 con salida mundial el 25 de junio de 2027 y seis primeros líderes; plataformas y editora no especificadas en la fuente.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Anime Updates (resumen Jump Festa día 1)",
+        "url": "https://animeupdates.com/news/jump-festa-2027-day-1-all-major-anime-manga-and-game-announcements"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-12-20-halo-pelicula-gematsu",
     "fecha": "2026-12-20",
     "cadencia": "diario",
