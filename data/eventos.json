@@ -1,5 +1,128 @@
 [
   {
+    "id": "2026-12-23-hollow-knight-silksong-steelslayer-gematsu",
+    "fecha": "2026-12-23",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Hollow Knight: Silksong – Steelslayer",
+    "resumen": "Team Cherry anuncia Steelslayer, expansión gratuita para 2027 con nuevos jefes, herramientas y música, protagonizada por la Asesina de Acero Sharpe, personaje ideado por un mecenas de Kickstarter.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-23-final-fantasy-vii-revelation-final",
+    "fecha": "2026-12-23",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Final Fantasy VII Revelation",
+    "resumen": "Game Informer desvela que Final Fantasy VII Revelation protagoniza la portada de su número de enero de 2027, con cobertura exclusiva a lo largo del mes.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Final Weapon",
+        "url": "https://finalweapon.net/2026/12/22/game-informer-final-fantasy-vii-revelation-cover-january-2027-issue/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-23-danganronpa-2x2-gematsu",
+    "fecha": "2026-12-23",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Danganronpa 2×2",
+    "resumen": "Spike Chunsoft publica el tráiler de personajes; sale el 14 de enero de 2027 en PS5, Xbox Series, Switch 2, Switch y PC.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/danganronpa-2x2-characters-trailer"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-23-white-album2-visual-enhanced-gematsu",
+    "fecha": "2026-12-23",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "WHITE ALBUM2 Visual Enhanced",
+    "resumen": "AQUAPLUS anuncia una versión mejorada de la novela visual WHITE ALBUM2 para Switch y PC; sin fecha en el titular.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/white-album2-visual-enhanced-announced-for-switch-pc"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-23-the-legend-of-zelda-pelicula-gematsu",
+    "fecha": "2026-12-23",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "The Legend of Zelda (película)",
+    "resumen": "Primer tráiler de la película de acción real en el Direct del 22 de diciembre; estreno el 30 de abril de 2027.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-live-action-movie-debut-trailer"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-23-perfect-dark-kotaku",
+    "fecha": "2026-12-23",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Perfect Dark (reinicio explorado por id Software)",
+    "resumen": "Marty Stratton confirma a IGN que id Software exploró un Perfect Dark con arte conceptual pero sin jugabilidad, y que no es su próximo juego.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Kotaku",
+        "url": "https://kotaku.com/doom-maker-id-software-confirms-it-explored-making-a-perfect-dark-reboot-2001011804"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-23-professor-layton-and-the-new-world-of-steam-opencritic",
+    "fecha": "2026-12-23",
+    "cadencia": "diario",
+    "tramo": "A",
+    "juego": "Professor Layton and the New World of Steam",
+    "resumen": "OpenCritic 72 con 9 críticas (la última, Cubed3, del 21 de diciembre) y 70 % positivas en Steam sobre 562 reseñas a 21 de diciembre.",
+    "puntuacion": 70,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/21804/professor-layton-and-the-new-world-of-steam/reviews"
+      },
+      {
+        "texto": "WASDland (datos de Steam)",
+        "url": "https://www.wasdland.com/game/professor-layton-and-the-new-world-of-steam-3384600/"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-12-22-mortal-shell-ii-gematsu",
     "fecha": "2026-12-22",
     "cadencia": "diario",
