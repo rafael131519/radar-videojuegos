@@ -1,5 +1,125 @@
 [
   {
+    "id": "2026-12-24-hollow-knight-silksong-steelslayer-levelup",
+    "fecha": "2026-12-24",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Hollow Knight: Silksong – Steelslayer",
+    "resumen": "Team Cherry anuncia una segunda expansión gratuita para 2027 con jefes nuevos (los Sleeping Blades, liderados por Sharpe), herramientas y música de Christopher Larkin, días después de Sea of Sorrow.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "LevelUp",
+        "url": "https://www.levelup.com/en/news/hollow-knight-silksong-announces-free-steelslayer-expansion-for-2027and-its-hornets-hardest-challenge-yet/"
+      },
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-24-project-gg-gameranx",
+    "fecha": "2026-12-24",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Project G.G.",
+    "resumen": "El CEO de PlatinumGames, Atsushi Inaba, confirma en el blog oficial que el desarrollo del último proyecto de Hideki Kamiya en el estudio está en pausa, no cancelado.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gameranx",
+        "url": "https://gameranx.com/updates/id/564577/article/platinumgames-finally-confirms-they-suspended-work-on-project-gg/"
+      },
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/platinumgames-pauses-development-on-project-gg"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-24-inazuma-eleven-re-gematsu",
+    "fecha": "2026-12-24",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Inazuma Eleven RE",
+    "resumen": "Level-5 retrasa el remake de Inazuma Eleven sin nueva fecha.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/inazuma-eleven-re-delayed-to-unannounced-date"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-24-white-album2-visual-enhanced-gematsu",
+    "fecha": "2026-12-24",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "WHITE ALBUM2 Visual Enhanced",
+    "resumen": "Primeros detalles, tráiler y capturas de la versión mejorada de la novela visual, anunciada para Switch y PC.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/white-album2-visual-enhanced-first-details-trailer-and-screenshots"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-24-persona-4-revival-gematsu",
+    "fecha": "2026-12-24",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Persona 4 Revival",
+    "resumen": "Atlus publica el tráiler 'Costume Change Vol. 2'; el juego sale el 18 de febrero de 2027 en PS5, Xbox Series y PC, y el 20 de mayo en Switch 2.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/persona-4-revival-costume-change-vol-2-trailer"
+      },
+      {
+        "texto": "Notebookcheck (fecha)",
+        "url": "https://notebookcheck.net/persona-4-revival-gets-february-2027-release-date.1403884.0.html"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-24-aeterna-lucis-opencritic",
+    "fecha": "2026-12-24",
+    "cadencia": "diario",
+    "tramo": "A",
+    "juego": "Aeterna Lucis",
+    "resumen": "El metroidvania español de Aeternum Game Studios sigue sumando análisis: 81 de media en OpenCritic con 39 críticas y 90 % de recomendación; Steam no llega aún a 500 reseñas.",
+    "puntuacion": 42,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/21639/x"
+      },
+      {
+        "texto": "Steam",
+        "url": "https://store.steampowered.com/app/2710920"
+      }
+    ],
+    "notas": [
+      "Puntuación sin la parte de comunidad: 24/30 crítica + 18/30 encaje; Steam 83 % de 297 reseñas (menos de 500)"
+    ]
+  },
+  {
     "id": "2026-12-23-hollow-knight-silksong-steelslayer-gematsu",
     "fecha": "2026-12-23",
     "cadencia": "diario",
