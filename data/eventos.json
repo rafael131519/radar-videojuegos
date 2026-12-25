@@ -1,5 +1,94 @@
 [
   {
+    "id": "2026-12-25-star-wars-kotor-ii-remake-gamesradar",
+    "fecha": "2026-12-25",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Star Wars: Knights of the Old Republic II (remake)",
+    "resumen": "Matt Karch, CEO de Saber Interactive, dice a GameFile que un remake de KOTOR 2 es «más probable que no» y «un paso muy lógico»; el remake del primero, anunciado en 2021, sigue sin fecha.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "GamesRadar+ (23-12-2026)",
+        "url": "https://www.gamesradar.com/games/action-rpg/star-wars-kotor-2-remake-much-more-likely-than-not-says-saber-ceo-it-would-be-a-very-very-logical-next-move-for-us/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-25-mass-effect-gamesradar",
+    "fecha": "2026-12-25",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Mass Effect",
+    "resumen": "El CEO de Saber Interactive afirma que el estudio ha hablado de revivir Mass Effect con ayuda de antiguos desarrolladores; no hay acuerdo con EA ni proyecto anunciado.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/mass-effect/star-wars-kotor-remake-devs-discussed-reviving-mass-effect-ceo-says-but-itd-need-to-be-done-respectfully-with-the-help-of-experts/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-25-zelda-majoras-mask-levelup",
+    "fecha": "2026-12-25",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "The Legend of Zelda: Majora's Mask",
+    "resumen": "Eiji Aonuma se pronuncia en una entrevista sobre un posible remake de Majora's Mask para Switch 2 tras el de Ocarina of Time; no hay anuncio y no he localizado la entrevista original.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "LevelUp (noticias)",
+        "url": "https://www.levelup.com/noticias/"
+      },
+      {
+        "texto": "OpenCritic News (24-12-2026)",
+        "url": "https://opencritic.com/news"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-25-gta-vi-levelup",
+    "fecha": "2026-12-25",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Grand Theft Auto VI",
+    "resumen": "Un análisis de archivos (dataminado) sugiere que se recortaron más de 500 canciones del juego; Rockstar no lo ha comentado.",
+    "puntuacion": null,
+    "confianza": "rumor de comunidad",
+    "fuentes": [
+      {
+        "texto": "LevelUp (noticias)",
+        "url": "https://www.levelup.com/noticias/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-25-raiden-i-ii-dx-collection-gematsu",
+    "fecha": "2026-12-25",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Raiden I•II•DX Collection",
+    "resumen": "MOSS anuncia, con título provisional, una recopilación con nueve versiones de los Raiden clásicos.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu (24-12-2026)",
+        "url": "https://www.gematsu.com/"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-12-24-hollow-knight-silksong-steelslayer-levelup",
     "fecha": "2026-12-24",
     "cadencia": "diario",
