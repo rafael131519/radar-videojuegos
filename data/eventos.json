@@ -1,5 +1,107 @@
 [
   {
+    "id": "2026-12-26-kingdom-hearts-iv-gematsu",
+    "fecha": "2026-12-26",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Kingdom Hearts IV",
+    "resumen": "Tai Yasue dice a Famitsu que 2027 es el año en que Kingdom Hearts IV termina su desarrollo y sale a la venta.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Gematsu (traducción de Famitsu)",
+        "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-26-nuevo-rpg-de-katsura-hashino-gematsu",
+    "fecha": "2026-12-26",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Nuevo RPG de Katsura Hashino (Atlus)",
+    "resumen": "Hashino confirma que dirige un RPG nuevo que define como más absorbente que sus trabajos anteriores; el anuncio aún está lejos.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Gematsu (traducción de Famitsu)",
+        "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-26-nuevo-juego-de-accion-de-hideaki-itsuno-gematsu",
+    "fecha": "2026-12-26",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Nuevo juego de acción de Hideaki Itsuno (LightSpeed Japan)",
+    "resumen": "Itsuno dice que quiere concretar pronto el anuncio de su nuevo juego de acción y que el desarrollo va bien.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Gematsu (traducción de Famitsu)",
+        "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-26-titulo-sorpresa-de-spike-chunsoft-gematsu",
+    "fecha": "2026-12-26",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Título sorpresa de Spike Chunsoft",
+    "resumen": "Shohei Sakakibara adelanta que Spike Chunsoft anunciará pronto un título sorpresa, además de Danganronpa 2x2.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Gematsu (traducción de Famitsu)",
+        "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-26-final-fantasy-40-aniversario-gematsu",
+    "fecha": "2026-12-26",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Final Fantasy (40 aniversario)",
+    "resumen": "Kitase y Saito recuerdan que Final Fantasy cumple 40 años en 2027 y NieR: Automata 10, como marco de anuncios de Square Enix.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Gematsu (traducción de Famitsu)",
+        "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-26-melty-blood-type-lumina-gematsu",
+    "fecha": "2026-12-26",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Melty Blood: Type Lumina",
+    "resumen": "Supera las 800.000 unidades entre envíos y ventas digitales; la secuela, Melty Blood: Twi-Lumina, sale el 22 de abril de 2027.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-800000"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-12-25-star-wars-kotor-ii-remake-gamesradar",
     "fecha": "2026-12-25",
     "cadencia": "diario",
