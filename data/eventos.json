@@ -1,5 +1,107 @@
 [
   {
+    "id": "2026-12-27-grand-theft-auto-vi-inven",
+    "fecha": "2026-12-27",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Grand Theft Auto VI",
+    "resumen": "El Colegio Americano de Médicos de Urgencias (ACEP, 38.000 miembros) pide por carta a Sam Houser que Rockstar retire las misiones con violencia en hospitales y declare los hospitales zonas protegidas; Rockstar no ha respondido a 26 de diciembre.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Inven Global",
+        "url": "https://www.invenglobal.com/articles/30498/unacceptable-acep-asks-rockstar-to-remove-hospital-violence-from-gta-vi"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-27-danganronpa-2x2-inven",
+    "fecha": "2026-12-27",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Danganronpa 2×2",
+    "resumen": "Spike Chunsoft pide en su cuenta inglesa de X que no se vean ni compartan vídeos e imágenes filtrados del juego y anuncia retiradas y posibles acciones legales; sale el 14 de enero de 2027.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Inven Global",
+        "url": "https://www.invenglobal.com/articles/30485/we-will-not-tolerate-leaked-footage-spike-chunsoft-tells-danganronpa-2x2-fans"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-27-shin-megami-tensei-gematsu",
+    "fecha": "2026-12-27",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Shin Megami Tensei (35 aniversario)",
+    "resumen": "Shinjiro Takata (Atlus) dice a Famitsu que la saga cumple 35 años en octubre de 2027 y que preparan un año de celebración.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Gematsu (entrevistas de Famitsu)",
+        "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-27-proyecto-de-fumihiko-yasuda-team-ninja-gematsu",
+    "fecha": "2026-12-27",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Proyecto de Fumihiko Yasuda (Team NINJA)",
+    "resumen": "Yasuda cumple 20 años como desarrollador y dice a Famitsu que espera anunciar en 2027 un proyecto que lleva años dirigiendo.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Gematsu (entrevistas de Famitsu)",
+        "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-27-proximo-juego-de-keiichiro-toyama-gematsu",
+    "fecha": "2026-12-27",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Próximo juego de Keiichiro Toyama (Bokeh Game Studio)",
+    "resumen": "El creador de Silent Hill y Siren dice a Famitsu que seguirá un tiempo trabajando en la sombra y que los siguientes pasos del estudio llegarán pronto.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Gematsu (entrevistas de Famitsu)",
+        "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-27-revival-de-acquire-gematsu",
+    "fecha": "2026-12-27",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Recuperación de una saga de ACQUIRE",
+    "resumen": "Takuma Endou fija «Revival» de títulos antiguos como objetivo de ACQUIRE para 2027 y apunta que podría anunciarse uno, sin decir cuál.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Gematsu (entrevistas de Famitsu)",
+        "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-12-26-kingdom-hearts-iv-gematsu",
     "fecha": "2026-12-26",
     "cadencia": "diario",
