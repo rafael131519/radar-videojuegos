@@ -1,5 +1,77 @@
 [
   {
+    "id": "2026-12-28-final-fantasy-vii-revelation-gamersky",
+    "fecha": "2026-12-28",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Final Fantasy VII Revelation",
+    "resumen": "Tetsuya Nomura dice a Game Informer que el final resuelve un misterio que el FFVII original dejó sin explicar y que quiere un cierre más centrado en las emociones de los personajes, como FFVIII y FFX; sale el 8 de abril de 2027.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "GamerSky (cita a Game Informer)",
+        "url": "https://www.gamersky.com/news/202612/2280669.shtml"
+      },
+      {
+        "texto": "Game Informer, reportaje de portada",
+        "url": "https://gameinformer.com/feature/2026/12/22/reclaiming-destiny"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-28-final-fantasy-vii-revelation-y-persona-4-revival-gamersky",
+    "fecha": "2026-12-28",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Final Fantasy VII Revelation y Persona 4 Revival",
+    "resumen": "En la encuesta de Famitsu de juegos más esperados, FFVII Revelation gana por 419 votos frente a 408 de Persona 4 Revival.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "GamerSky (cita a Famitsu)",
+        "url": "https://www.gamersky.com/news/202612/2280693.shtml"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-28-intergalactic-the-heretic-prophet-gamersky",
+    "fecha": "2026-12-28",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Intergalactic: The Heretic Prophet",
+    "resumen": "Bonus XP, citando a varias fuentes internas, sitúa el lanzamiento en PS5 en otoño de 2027; Push Square apunta a septiembre-noviembre y a una presentación en el State of Play de febrero o junio. Sony no lo ha confirmado.",
+    "puntuacion": null,
+    "confianza": "rumor de comunidad",
+    "fuentes": [
+      {
+        "texto": "GamerSky (cita a Bonus XP y Push Square)",
+        "url": "https://www.gamersky.com/news/202612/2280959.shtml"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-28-gang-of-dragon-gamersky",
+    "fecha": "2026-12-28",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Gang of Dragon",
+    "resumen": "Toshihiro Nagoshi dice en el panel de fin de año de Famitsu que el juego de yakuzas con Ma Dong-seok llegó a fase alfa, pese a que Nagoshi Studio se disolvió el 31 de octubre tras perder la financiación de NetEase.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "GamerSky (cita a Famitsu)",
+        "url": "https://www.gamersky.com/news/202612/2280969.shtml"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-12-27-grand-theft-auto-vi-inven",
     "fecha": "2026-12-27",
     "cadencia": "diario",
