@@ -1,5 +1,77 @@
 [
   {
+    "id": "2026-12-29-ever-fables-gematsu",
+    "fecha": "2026-12-29",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Ever Fables",
+    "resumen": "NorthStar Games (Ho Chi Minh, Vietnam) anuncia esta aventura de cuento oscuro para PS5, Xbox Series, Switch 2 y PC, sin fecha: una niña guía una luz antigua para liberar animales encadenados y la luz le cuesta su infancia.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/dark-fairy-tale-adventure-game-ever-fables-announced-for-ps5-xbox-series-switch-2-and-pc"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-29-bringer-gematsu",
+    "fecha": "2026-12-29",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Bringer",
+    "resumen": "YHKT Entertainment abre inscripciones para una prueba técnica en Android en enero de 2027 de este RPG de acción narrativo en Unreal Engine 5.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/bringer-mobile-tech-alpha-for-android-set-for-january-2027"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-29-starry-sky-spring-memories-siliconera",
+    "fecha": "2026-12-29",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Starry Sky: Spring Memories",
+    "resumen": "El otome llegará en inglés a Steam en 2027.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Siliconera",
+        "url": "https://www.siliconera.com/otome-game-starry-sky-spring-memories-will-be-in-english-on-pc/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-29-bushiroad-new-year-presentation-2027-bushiroad",
+    "fecha": "2026-12-29",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Bushiroad New Year Presentation 2027",
+    "resumen": "Bushiroad emitirá el 8 de enero de 2027 a las 12:30 JST (4:30 en España) una presentación por su 20 aniversario con Cardfight!! Vanguard y BanG Dream.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Bushiroad",
+        "url": "https://bushiroad.com/2027newyear_launch_event_en"
+      },
+      {
+        "texto": "Simulation Daily",
+        "url": "https://simulationdaily.com/news/today-in-gaming-news-december-28-2026"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-12-28-final-fantasy-vii-revelation-gamersky",
     "fecha": "2026-12-28",
     "cadencia": "diario",
