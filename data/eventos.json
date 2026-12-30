@@ -1,5 +1,64 @@
 [
   {
+    "id": "2026-12-30-persona-5-the-phantom-x-siliconera",
+    "fecha": "2026-12-30",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Persona 5: The Phantom X",
+    "resumen": "Atlus prepara para 2027 un crossover con Persona 4 Revival, escrito por uno de los guionistas del remake, tras el evento de Persona 3 Reload; sin plantilla ni fecha.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Siliconera (portada, 29/12)",
+        "url": "https://www.siliconera.com/"
+      },
+      {
+        "texto": "dLcompare",
+        "url": "https://www.dlcompare.com/gaming-news/persona-4-revival-is-crossing-over-with-persona-5-the-phantom-x-in-2027-97577"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-30-grand-theft-auto-vi-tmz",
+    "fecha": "2026-12-30",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Grand Theft Auto VI",
+    "resumen": "El actor George Anthony Richardson demanda en Nueva York a Rockstar por usar rasgos faciales y físicos suyos en el personaje Boobie más allá de lo cedido; un director de casting lo niega y dice que solo se usó su voz.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "TMZ",
+        "url": "https://www.tmz.com/2026/12/28/rockstar-games-sued-by-actor-over-gta-vi/"
+      },
+      {
+        "texto": "Inven Global",
+        "url": "https://www.invenglobal.com/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-30-another-crabs-treasure-twistedvoxel",
+    "fecha": "2026-12-30",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Another Crab's Treasure",
+    "resumen": "Un usuario de Reddit con aciertos previos apunta a que es el juego gratuito misterioso de Epic Games Store del 30 de diciembre; Epic no lo ha confirmado.",
+    "puntuacion": null,
+    "confianza": "rumor de comunidad",
+    "fuentes": [
+      {
+        "texto": "Twisted Voxel",
+        "url": "https://twistedvoxel.com/epic-games-store-december-30-mystery-game-leak/"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-12-29-ever-fables-gematsu",
     "fecha": "2026-12-29",
     "cadencia": "diario",
