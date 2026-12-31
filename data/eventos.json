@@ -131,6 +131,321 @@
     "notas": []
   },
   {
+    "id": "2026-12-31-the-legend-of-zelda-ocarina-of-time-opencritic",
+    "fecha": "2026-12-31",
+    "cadencia": "anual",
+    "tramo": "A",
+    "juego": "The Legend of Zelda: Ocarina of Time",
+    "resumen": "Puesto 1 del top 15 de 2026: 96 en OpenCritic y 9,0 de usuarios en Metacritic (42.854 votos).",
+    "puntuacion": 95,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/21344/the-legend-of-zelda-ocarina-of-time"
+      },
+      {
+        "texto": "Metacritic",
+        "url": "https://www.metacritic.com/game/the-legend-of-zelda-ocarina-of-time-2026/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-31-the-wolf-among-us-remastered-opencritic",
+    "fecha": "2026-12-31",
+    "cadencia": "anual",
+    "tramo": "A",
+    "juego": "The Wolf Among Us Remastered",
+    "resumen": "Puesto 2 del top 15 de 2026: 84 en OpenCritic y 94 % de 1.648 reseñas positivas en Steam.",
+    "puntuacion": 93,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/21580/the-wolf-among-us-remastered"
+      },
+      {
+        "texto": "Steam",
+        "url": "https://store.steampowered.com/app/3884860/The_Wolf_Among_Us_Remastered/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-31-resident-evil-requiem-opencritic",
+    "fecha": "2026-12-31",
+    "cadencia": "anual",
+    "tramo": "A",
+    "juego": "Resident Evil Requiem",
+    "resumen": "Puesto 3 del top 15 de 2026: 89 en OpenCritic y 9,2 de usuarios en Metacritic (19.827 votos).",
+    "puntuacion": 93,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/18716/resident-evil-requiem"
+      },
+      {
+        "texto": "Metacritic",
+        "url": "https://www.metacritic.com/game/resident-evil-requiem/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-31-the-witcher-3-wild-hunt-remastered-opencritic",
+    "fecha": "2026-12-31",
+    "cadencia": "anual",
+    "tramo": "A",
+    "juego": "The Witcher 3: Wild Hunt Remastered",
+    "resumen": "Puesto 4 del top 15 de 2026: 91 en OpenCritic y 8,9 de usuarios en Metacritic (1.775 votos).",
+    "puntuacion": 92,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/21276/the-witcher-3-wild-hunt-remastered"
+      },
+      {
+        "texto": "Metacritic",
+        "url": "https://www.metacritic.com/game/the-witcher-3-wild-hunt-remastered/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-31-opus-prism-peak-opencritic",
+    "fecha": "2026-12-31",
+    "cadencia": "anual",
+    "tramo": "A",
+    "juego": "OPUS: Prism Peak",
+    "resumen": "Puesto 5 del top 15 de 2026: 87 en OpenCritic y 93 % de 1.247 reseñas positivas en Steam.",
+    "puntuacion": 91,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/20251/opus-prism-peak"
+      },
+      {
+        "texto": "Steam",
+        "url": "https://store.steampowered.com/app/1947910/OPUS_Prism_Peak/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-31-schrodingers-call-opencritic",
+    "fecha": "2026-12-31",
+    "cadencia": "anual",
+    "tramo": "A",
+    "juego": "Schrödinger's Call",
+    "resumen": "Puesto 6 del top 15 de 2026: 90 en OpenCritic y 94 % de 1.262 reseñas positivas en Steam.",
+    "puntuacion": 91,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/20596/schr-dingers-call"
+      },
+      {
+        "texto": "Steam",
+        "url": "https://store.steampowered.com/app/2090390/Schrodingers_Call/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-31-trails-in-the-sky-2nd-chapter-opencritic",
+    "fecha": "2026-12-31",
+    "cadencia": "anual",
+    "tramo": "A",
+    "juego": "Trails in the Sky 2nd Chapter",
+    "resumen": "Puesto 7 del top 15 de 2026: 92 en OpenCritic y 8,9 de usuarios en Metacritic (386 votos).",
+    "puntuacion": 89,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/21335/trails-in-the-sky-2nd-chapter"
+      },
+      {
+        "texto": "Metacritic",
+        "url": "https://www.metacritic.com/game/trails-in-the-sky-2nd-chapter/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-31-pragmata-opencritic",
+    "fecha": "2026-12-31",
+    "cadencia": "anual",
+    "tramo": "A",
+    "juego": "Pragmata",
+    "resumen": "Puesto 8 del top 15 de 2026: 87 en OpenCritic y 8,7 de usuarios en Metacritic (3.215 votos).",
+    "puntuacion": 87,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/19920/pragmata"
+      },
+      {
+        "texto": "Metacritic",
+        "url": "https://www.metacritic.com/game/pragmata/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-31-final-fantasy-resonance-opencritic",
+    "fecha": "2026-12-31",
+    "cadencia": "anual",
+    "tramo": "A",
+    "juego": "Final Fantasy Resonance",
+    "resumen": "Puesto 9 del top 15 de 2026: 85 en OpenCritic y 8,8 de usuarios en Metacritic (694 votos).",
+    "puntuacion": 87,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/20820/final-fantasy-resonance"
+      },
+      {
+        "texto": "Metacritic",
+        "url": "https://www.metacritic.com/game/final-fantasy-resonance/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-31-fire-emblem-fortunes-weave-opencritic",
+    "fecha": "2026-12-31",
+    "cadencia": "anual",
+    "tramo": "A",
+    "juego": "Fire Emblem: Fortune's Weave",
+    "resumen": "Puesto 10 del top 15 de 2026: 89 en OpenCritic y 8,5 de usuarios en Metacritic (1.364 votos).",
+    "puntuacion": 85,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/20819/fire-emblem-fortunes-weave"
+      },
+      {
+        "texto": "Metacritic",
+        "url": "https://www.metacritic.com/game/fire-emblem-fortunes-weave/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-31-control-resonant-opencritic",
+    "fecha": "2026-12-31",
+    "cadencia": "anual",
+    "tramo": "A",
+    "juego": "Control Resonant",
+    "resumen": "Puesto 11 del top 15 de 2026: 83 en OpenCritic y 8,6 de usuarios en Metacritic (1.914 votos).",
+    "puntuacion": 84,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/20766/control-resonant"
+      },
+      {
+        "texto": "Metacritic",
+        "url": "https://www.metacritic.com/game/control-resonant/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-31-the-blood-of-dawnwalker-opencritic",
+    "fecha": "2026-12-31",
+    "cadencia": "anual",
+    "tramo": "A",
+    "juego": "The Blood of Dawnwalker",
+    "resumen": "Puesto 12 del top 15 de 2026: 84 en OpenCritic y 8,2 de usuarios en Metacritic (2.109 votos).",
+    "puntuacion": 84,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/20499/the-blood-of-dawnwalker"
+      },
+      {
+        "texto": "Metacritic",
+        "url": "https://www.metacritic.com/game/the-blood-of-dawnwalker/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-31-assassins-creed-black-flag-resynced-opencritic",
+    "fecha": "2026-12-31",
+    "cadencia": "anual",
+    "tramo": "A",
+    "juego": "Assassin's Creed: Black Flag Resynced",
+    "resumen": "Puesto 13 del top 15 de 2026: 84 en OpenCritic y 8,3 de usuarios en Metacritic (1.710 votos).",
+    "puntuacion": 83,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/20463/assassins-creed-black-flag-resynced"
+      },
+      {
+        "texto": "Metacritic",
+        "url": "https://www.metacritic.com/game/assassins-creed-black-flag-resynced/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-31-elden-ring-tarnished-edition-opencritic",
+    "fecha": "2026-12-31",
+    "cadencia": "anual",
+    "tramo": "A",
+    "juego": "Elden Ring: Tarnished Edition",
+    "resumen": "Puesto 14 del top 15 de 2026: 89 en OpenCritic y 8,5 de usuarios en Metacritic (606 votos).",
+    "puntuacion": 83,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/20779/elden-ring-tarnished-edition"
+      },
+      {
+        "texto": "Metacritic",
+        "url": "https://www.metacritic.com/game/elden-ring-tarnished-edition/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-31-esoteric-ebb-opencritic",
+    "fecha": "2026-12-31",
+    "cadencia": "anual",
+    "tramo": "A",
+    "juego": "Esoteric Ebb",
+    "resumen": "Puesto 15 del top 15 de 2026: 88 en OpenCritic y 95 % de 8.580 reseñas positivas en Steam.",
+    "puntuacion": 82,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/20180/esoteric-ebb"
+      },
+      {
+        "texto": "Steam",
+        "url": "https://store.steampowered.com/app/2057760/Esoteric_Ebb/"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-12-30-persona-5-the-phantom-x-siliconera",
     "fecha": "2026-12-30",
     "cadencia": "diario",
