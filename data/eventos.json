@@ -1,5 +1,136 @@
 [
   {
+    "id": "2026-12-31-attack-on-titan-3-opencritic",
+    "fecha": "2026-12-31",
+    "cadencia": "diario",
+    "tramo": "A",
+    "juego": "Attack on Titan 3",
+    "resumen": "OpenCritic 73 de media con 43 % de críticos que lo recomiendan (46 análisis); Siliconera publica el 30 de diciembre una prueba en Switch 2 que mide 30 fps o menos y la presenta como aviso, no como análisis.",
+    "puntuacion": 42,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/21305/attack-on-titan-3"
+      },
+      {
+        "texto": "Siliconera",
+        "url": "https://www.siliconera.com/attack-on-titan-3-is-a-painful-goodbye-on-switch-2/"
+      }
+    ],
+    "notas": [
+      "Sin parte de comunidad: no he encontrado el porcentaje de reseñas de Steam; puntuación sobre 60 puntos posibles"
+    ]
+  },
+  {
+    "id": "2026-12-31-warhammer-40000-dark-heresy-gamersky",
+    "fecha": "2026-12-31",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Warhammer 40,000: Dark Heresy",
+    "resumen": "El CRPG de Owlcat pasa del 28 de enero al 25 de febrero de 2027 en PC, PS5 y Xbox Series, según GamerSky citando a Polygon; no he encontrado el comunicado de Owlcat.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "GamerSky",
+        "url": "https://www.gamersky.com/news/202612/2282928.shtml"
+      },
+      {
+        "texto": "Gematsu (fecha anterior)",
+        "url": "https://gematsu.com/2026/11/warhammer-40000-dark-heresy-launches-january-28-2027-for-ps5-xbox-series-and-pc-later-for-switch-2"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-31-intergalactic-the-heretic-prophet-gamersky",
+    "fecha": "2026-12-31",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Intergalactic: The Heretic Prophet",
+    "resumen": "GamerSky recoge que Neil Druckmann dijo en una charla con Patton Oswalt que el juego está en su última fase de producción y que en 2027 enseñarán jugabilidad y más historia.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "GamerSky",
+        "url": "https://www.gamersky.com/news/202612/2283090.shtml"
+      }
+    ],
+    "notas": [
+      "La declaración es de noviembre; GamerSky no enlaza la entrevista original"
+    ]
+  },
+  {
+    "id": "2026-12-31-proximo-juego-de-fromsoftware-gamersky",
+    "fecha": "2026-12-31",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Próximo juego de Hidetaka Miyazaki (FromSoftware)",
+    "resumen": "Un rumor sin fuente identificada, recogido por GamerSky, dice que el próximo gran juego de Miyazaki será solo para un jugador, con mapa compacto e interconectado.",
+    "puntuacion": null,
+    "confianza": "rumor de comunidad",
+    "fuentes": [
+      {
+        "texto": "GamerSky",
+        "url": "https://www.gamersky.com/news/202612/2283145.shtml"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-31-the-last-of-us-part-iii-gamersky",
+    "fecha": "2026-12-31",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "The Last of Us Part III",
+    "resumen": "GamerSky publica un informe según el cual saldría a finales de 2028 y Ellie no sería la protagonista; no he podido abrir el artículo ni identificar la fuente original.",
+    "puntuacion": null,
+    "confianza": "rumor de comunidad",
+    "fuentes": [
+      {
+        "texto": "GamerSky",
+        "url": "https://www.gamersky.com/news/202612/2282764.shtml"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-31-varsapura-sina",
+    "fecha": "2026-12-31",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Varsapura (雨之城, miHoYo)",
+    "resumen": "El mundo abierto urbano de miHoYo en Unreal Engine 5 recibe la licencia china de la NPPA para móvil y PC en el lote de diciembre (226 juegos nacionales y 7 importados).",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Sina Games",
+        "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908y7c7.html"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2026-12-31-playstation-6-notebookcheck",
+    "fecha": "2026-12-31",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "PlayStation 6 (hardware)",
+    "resumen": "Un usuario de los foros de AnandTech encuentra los nombres AT Lite1 B0 y ATLite3 en drivers de AMD RDNA 5, que se atribuyen a la consola Orion y la portátil Canis; nada confirma que sean de PlayStation.",
+    "puntuacion": null,
+    "confianza": "rumor de comunidad",
+    "fuentes": [
+      {
+        "texto": "Notebookcheck",
+        "url": "https://www.notebookcheck.net/PS6-console-and-handheld-AMD-chips-possibly-spotted-hinting-at-earlier-release-date.1492285.0.html"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-12-30-persona-5-the-phantom-x-siliconera",
     "fecha": "2026-12-30",
     "cadencia": "diario",
