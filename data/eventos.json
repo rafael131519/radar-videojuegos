@@ -168,6 +168,48 @@
     "notas": []
   },
   {
+    "id": "2027-01-01-stalker-2-heart-of-chornobyl-gsc",
+    "fecha": "2027-01-01",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+    "resumen": "GSC Game World publica «Make a Wish», un vídeo de Año Nuevo de cinco minutos sin jugabilidad centrado en el Monolito que termina con un rótulo de 2027; no lo vincula a la segunda expansión del pase de temporada.",
+    "puntuacion": null,
+    "confianza": "confirmado oficial",
+    "fuentes": [
+      {
+        "texto": "Gamereactor",
+        "url": "https://www.gamereactor.eu/stalker-2-new-year-teaser-gsc-game-world/"
+      },
+      {
+        "texto": "The Escapist",
+        "url": "https://www.escapistmagazine.com/s-t-a-l-k-e-r-2s-monolith-teaser-repeats-the-cost-of-hope-playbook-and-points-to-2027/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2027-01-01-kingdom-hearts-iv-gematsu",
+    "fecha": "2027-01-01",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Kingdom Hearts IV",
+    "resumen": "Tai Yasue (codirector, Square Enix) dice en la encuesta de fin de año de Gematsu y 4Gamer que el juego terminará su desarrollo y saldrá en 2027.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Gematsu",
+        "url": "https://gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions"
+      },
+      {
+        "texto": "Nintendo Wire",
+        "url": "https://nintendowire.com/news/2026/12/29/kingdom-hearts-iv-will-launch-in-2027-as-one-of-the-series-largest-games-says-co-director/"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-12-31-attack-on-titan-3-opencritic",
     "fecha": "2026-12-31",
     "cadencia": "diario",
