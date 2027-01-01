@@ -1,5 +1,173 @@
 [
   {
+    "id": "2027-01-01-thief-the-dark-project-remastered-opencritic",
+    "fecha": "2027-01-01",
+    "cadencia": "mensual",
+    "tramo": "A",
+    "juego": "Thief: The Dark Project Remastered",
+    "resumen": "Top de diciembre de 2026: 82 en OpenCritic (46 críticas) y 92 % de 675 reseñas positivas en Steam.",
+    "puntuacion": 81,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/21831/thief-the-dark-project-remastered"
+      },
+      {
+        "texto": "Reseñas de Steam (Wasdland)",
+        "url": "https://www.wasdland.com/game/thief-the-dark-project-remastered-4200960/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2027-01-01-professor-layton-and-the-new-world-of-steam-opencritic",
+    "fecha": "2027-01-01",
+    "cadencia": "mensual",
+    "tramo": "A",
+    "juego": "Professor Layton and the New World of Steam",
+    "resumen": "Top de diciembre de 2026: 72 en OpenCritic (11 críticas) y 6,8 de usuarios en Metacritic (110 votos).",
+    "puntuacion": 74,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/21804/professor-layton-and-the-new-world-of-steam/reviews"
+      },
+      {
+        "texto": "Metacritic",
+        "url": "https://www.metacritic.com/game/professor-layton-and-the-new-world-of-steam/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2027-01-01-rayman-legends-retold-opencritic",
+    "fecha": "2027-01-01",
+    "cadencia": "mensual",
+    "tramo": "A",
+    "juego": "Rayman Legends Retold",
+    "resumen": "Top de diciembre de 2026: 84 en OpenCritic (137 críticas) y 8,5 de usuarios en Metacritic (529 votos).",
+    "puntuacion": 73,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/20773/rayman-legends-retold"
+      },
+      {
+        "texto": "Metacritic",
+        "url": "https://www.metacritic.com/game/rayman-legends-retold/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2027-01-01-guns-of-eschaton-opencritic",
+    "fecha": "2027-01-01",
+    "cadencia": "mensual",
+    "tramo": "A",
+    "juego": "Guns of Eschaton",
+    "resumen": "Top de diciembre de 2026: 73 en OpenCritic y 73 % de 539 reseñas positivas en Steam (copia del 13 de diciembre).",
+    "puntuacion": 69,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/"
+      },
+      {
+        "texto": "Steam",
+        "url": "https://store.steampowered.com/app/3734220"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2027-01-01-dragon-quest-monsters-the-withered-world-opencritic",
+    "fecha": "2027-01-01",
+    "cadencia": "mensual",
+    "tramo": "A",
+    "juego": "Dragon Quest Monsters: The Withered World",
+    "resumen": "Top de diciembre de 2026: 74 en OpenCritic (80 críticas) y 63 % de 718 reseñas positivas en Steam, con quejas por el precio de los DLC.",
+    "puntuacion": 67,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/20825/dragon-quest-monsters-the-withered-world"
+      },
+      {
+        "texto": "Reseñas de Steam (Wasdland)",
+        "url": "https://www.wasdland.com/game/dragon-quest-monsters-the-withered-world-3681610/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2027-01-01-attack-on-titan-3-opencritic",
+    "fecha": "2027-01-01",
+    "cadencia": "mensual",
+    "tramo": "A",
+    "juego": "Attack on Titan 3",
+    "resumen": "Top de diciembre de 2026: 72 en OpenCritic y 6,0 de usuarios en Metacritic (110 votos).",
+    "puntuacion": 67,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/"
+      },
+      {
+        "texto": "Metacritic",
+        "url": "https://www.metacritic.com/game/attack-on-titan-3/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2027-01-01-warhammer-40000-dawn-of-war-iv-opencritic",
+    "fecha": "2027-01-01",
+    "cadencia": "mensual",
+    "tramo": "A",
+    "juego": "Warhammer 40,000: Dawn of War IV",
+    "resumen": "Top de diciembre de 2026: 85 en OpenCritic (69 críticas) y 7,5 de usuarios en Metacritic (129 votos).",
+    "puntuacion": 66,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv"
+      },
+      {
+        "texto": "Metacritic",
+        "url": "https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2027-01-01-path-of-exile-2-opencritic",
+    "fecha": "2027-01-01",
+    "cadencia": "mensual",
+    "tramo": "A",
+    "juego": "Path of Exile 2 (1.0)",
+    "resumen": "Top de diciembre de 2026: Sale de acceso anticipado con 87 en OpenCritic y 7,4 de usuarios en Metacritic (210 votos).",
+    "puntuacion": 62,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/"
+      },
+      {
+        "texto": "Metacritic",
+        "url": "https://www.metacritic.com/game/path-of-exile-2/"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2026-12-31-attack-on-titan-3-opencritic",
     "fecha": "2026-12-31",
     "cadencia": "diario",
