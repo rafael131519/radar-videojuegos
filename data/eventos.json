@@ -1,5 +1,85 @@
 [
   {
+    "id": "2027-01-02-slitterhead-comicbook",
+    "fecha": "2027-01-02",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Slitterhead",
+    "resumen": "Una clasificación por edades en Taiwán apunta a un port para Switch 2 del juego de terror de Bokeh Game Studio, el estudio de Keiichiro Toyama.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "ComicBook.com",
+        "url": "https://comicbook.com/gaming/news/nintendo-switch-2-games-new-leaked-2027/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2027-01-02-dead-island-2-comicbook",
+    "fecha": "2027-01-02",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Dead Island 2",
+    "resumen": "La misma clasificación por edades en Taiwán apunta a un port para Switch 2 del juego de Dambuster Studios y Deep Silver.",
+    "puntuacion": null,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "ComicBook.com",
+        "url": "https://comicbook.com/gaming/news/nintendo-switch-2-games-new-leaked-2027/"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2027-01-02-resident-evil-ettoday",
+    "fecha": "2027-01-02",
+    "cadencia": "diario",
+    "tramo": "B",
+    "juego": "Resident Evil",
+    "resumen": "La filtradora Millie A asegura que en 2027 habrá una colaboración grande de Resident Evil con otra franquicia conocida, sin decir cuál; Capcom no lo ha confirmado.",
+    "puntuacion": null,
+    "confianza": "rumor de comunidad",
+    "fuentes": [
+      {
+        "texto": "ETtoday Game",
+        "url": "https://game.ettoday.net/article/3296900.htm"
+      },
+      {
+        "texto": "News Minimalist",
+        "url": "https://www.newsminimalist.com/articles/resident-evil-leaker-claims-major-2027-crossover-ee7e0fd0"
+      }
+    ],
+    "notas": []
+  },
+  {
+    "id": "2027-01-02-stardust-wish-of-witch-siliconera",
+    "fecha": "2027-01-02",
+    "cadencia": "diario",
+    "tramo": "A",
+    "juego": "STARDUST: Wish of Witch",
+    "resumen": "Siliconera le pone un 6/10 a la versión de Switch 2 y la critica por alargarse demasiado; en Steam tiene un 81 % de reseñas positivas sobre 789. Puntuación parcial porque no aparece la media de OpenCritic.",
+    "puntuacion": 40,
+    "confianza": "fiable",
+    "fuentes": [
+      {
+        "texto": "Siliconera",
+        "url": "https://www.siliconera.com/review-stardust-wish-of-witch-feels-a-bit-over-padded/"
+      },
+      {
+        "texto": "Steam",
+        "url": "https://store.steampowered.com/app/3936730/STARDUST/"
+      },
+      {
+        "texto": "OpenCritic",
+        "url": "https://opencritic.com/game/20945/stardust-wish-of-witch"
+      }
+    ],
+    "notas": []
+  },
+  {
     "id": "2027-01-01-thief-the-dark-project-remastered-opencritic",
     "fecha": "2027-01-01",
     "cadencia": "mensual",
